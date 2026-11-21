@@ -31,3 +31,6 @@
 ## Contenu
 19. Y a-t-il de bonnes photos du centre et de ses environs (et l'autorisation de les utiliser) ?
 20. Qui pourrait réaliser une vidéo explicative, ou une interview d'un bénévole ?
+
+## Méthode de travail
+21. Comment les membres techniques de l'équipe recueillent-ils les contributions (idées, remarques, corrections) des personnes non techniques, pour qu'elles arrivent chez le responsable des documents sous forme de GitHub Issue ? (voir D7 dans [05 – Décisions](05-decisions.md))

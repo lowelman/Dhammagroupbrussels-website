@@ -18,6 +18,7 @@ We are now in **phase 1**.
 |---|---|
 | Decision-maker / final approval | ? |
 | Project lead / developer | Lowie |
+| Document maintainer (the only one who edits the `.md` files) | Lowie |
 | Content (texts, photos) | ? |
 | Translation review FR / NL / EN | ? |
 | Registration coordinators (test the booking process) | ? |
@@ -30,6 +31,11 @@ We are now in **phase 1**.
 - **Claude Code** (in VS Code): help with writing, translation and development.
 
 ## How to contribute to the documents
+- Only the **document maintainer** edits the `.md` files (see decision D7 in [05 – Decisions](05-decisions.md)).
+- **Technical team members** submit their input via a **GitHub Issue**:
+  1. In the repository, go to **Issues → New issue** and choose the form **"Input for the project documents"**.
+  2. Choose the type of input (idea, remark, correction, question, proposed decision) and the document, and write your message.
+  3. The document maintainer processes it into the documents (idea → [03](03-ideas.md), question → [06](06-open-questions.md), decision → [05](05-decisions.md)) and closes the issue with a reference to the change.
 - Write in English, French or Dutch – whatever you prefer. See [08 – Translation workflow](08-translation-workflow.md).
-- Non-technical team members can send their input to Lowie (e-mail, Word, comments in a PDF); Lowie adds it to the documents.
+- How input from **non-technical team members** is collected will be decided later. Until then, they can send their input to Lowie (e-mail, Word, comments in a PDF).
 - New decisions always go into [05 – Decisions](05-decisions.md).

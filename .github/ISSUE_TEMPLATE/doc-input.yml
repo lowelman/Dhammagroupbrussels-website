@@ -1,0 +1,62 @@
+name: Input for the project documents
+description: "Idea, remark, correction or question about the documents in docs/. · Idée, remarque, correction ou question. · Idee, opmerking, correctie of vraag."
+title: "[Input] "
+labels: ["input"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only the document maintainer edits the `.md` files in `docs/`. Use this form to send your input; it will be processed into the documents and this issue will be closed with a link to the change.
+        You may write in **English, French or Dutch**. · Vous pouvez écrire en anglais, français ou néerlandais. · Je mag schrijven in het Engels, Frans of Nederlands.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of input · Type · Soort
+      options:
+        - Idea · Idée · Idee
+        - Remark · Remarque · Opmerking
+        - Correction · Correction · Correctie
+        - Question · Question · Vraag
+        - Proposed decision · Décision proposée · Voorgestelde beslissing
+    validations:
+      required: true
+
+  - type: dropdown
+    id: document
+    attributes:
+      label: Which document? · Quel document ? · Welk document?
+      multiple: true
+      options:
+        - 01 – Current situation
+        - 02 – Goals and requirements
+        - 03 – Ideas
+        - 04 – Technology and architecture
+        - 05 – Decisions
+        - 06 – Open questions
+        - 07 – Way of working
+        - 08 – Translation workflow
+        - 09 – Registration and occupancy
+        - New document / other · Nouveau document / autre · Nieuw document / ander
+    validations:
+      required: true
+
+  - type: input
+    id: section
+    attributes:
+      label: Section or heading (optional) · Section (facultatif) · Sectie (optioneel)
+      placeholder: "e.g. 2. Registration and payment"
+
+  - type: textarea
+    id: content
+    attributes:
+      label: Your input · Votre contribution · Je input
+      description: "Describe your idea, remark or question. For a correction: what is there now, and what should it be?"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional) · Source (facultatif) · Bron (optioneel)
+      description: "Where does this come from? e.g. a meeting, a conversation with a volunteer, a document. Do not paste personal e-mail addresses or phone numbers."

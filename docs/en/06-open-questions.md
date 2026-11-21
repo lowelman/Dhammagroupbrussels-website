@@ -31,3 +31,6 @@
 ## Content
 19. Are there good photos of the centre and its surroundings (and permission to use them)?
 20. Who could make an explanatory video, or a volunteer interview?
+
+## Way of working
+21. How do the technical team members collect input (ideas, remarks, corrections) from non-technical people, so that it reaches the document maintainer as a GitHub Issue? (see D7 in [05 – Decisions](05-decisions.md))

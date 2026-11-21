@@ -31,3 +31,6 @@
 ## Inhoud
 19. Zijn er goede foto's van het centrum en de omgeving (en toestemming om ze te gebruiken)?
 20. Wie zou een uitlegvideo of een interview met een vrijwilliger kunnen maken?
+
+## Werkwijze
+21. Hoe verzamelen de technische teamleden de input (ideeën, opmerkingen, correcties) van niet-technische mensen, zodat die als GitHub Issue bij de documentbeheerder terechtkomt? (zie D7 in [05 – Beslissingen](05-decisions.md))
