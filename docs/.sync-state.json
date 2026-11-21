@@ -1,0 +1,42 @@
+{
+    "01-current-situation.md":  {
+                                    "en":  "DD4298AB3440EEDA9B8226393E649965013D0F8194584E3370F9402FCF18F2C7",
+                                    "fr":  "043C87361C0C451D4352AD41E4BEA52B57A069657B3A50BE80BCC04081244A61",
+                                    "nl":  "BDED138B9C62CCDE46C8101F035AC3763E43D5B591405D44005C97E2C5FCDA98"
+                                },
+    "02-goals-and-requirements.md":  {
+                                         "en":  "AC1ACAC643456B8A8A4758C06B7E3D02FD8BCCCBE5C807B5CB0D4BD0B35313EB",
+                                         "fr":  "95825A03110483079D86D6D5F8282082F55D72FCA23C15BE0D0B8EB12D1F7759",
+                                         "nl":  "C9625054D6F77A6E77D8B1564539B76665274275A70B9EAC6871B1C03301E059"
+                                     },
+    "03-ideas.md":  {
+                        "en":  "A8576F62B0BD56B32BA27D3A993AEC27CF03C52FFFCA7A65BEA357165D0D187D",
+                        "fr":  "BF432D9EAB01F5CEC8B24789DA4494CF76AB53A0F31E63CC7201B1A344D67744",
+                        "nl":  "F48F102B5A01E589E5B9F1312AAD7F9B06ED82F942BDAADA405D66FDE18003FA"
+                    },
+    "04-technology-and-architecture.md":  {
+                                              "en":  "E960CBFBB6908F525C670949C43632D8D63A68473D7DD3B943617E41A9AE490D",
+                                              "fr":  "AA3416B3EC08E1125ED87C99D7A706B64369E06780CBEF3B0D46E8FF893A2CCD",
+                                              "nl":  "BFD1EFF3761A14EA19C5049DA74F3902308E03DFE24BE59DB16CD1CE88D00C47"
+                                          },
+    "05-decisions.md":  {
+                            "en":  "71BADE45B0D69F6A0FFB17F7D73CAF54793F88EA6DE8BED1570D0A55A0B8E2E8",
+                            "fr":  "E28CF479EF6398FF30A2B15414DF9D838FF9509C2CA4DA81A3C09FCA1B363400",
+                            "nl":  "B246E543CD8C20C0795E85734433953B940A945FCD7F41D572696F1E86E6092D"
+                        },
+    "06-open-questions.md":  {
+                                 "en":  "F4B7DD5A27A02ECB14EC2B5CA1DBA074FD11219348D33CABC291BB30B5870DF1",
+                                 "fr":  "FE35F19A95343C52BE327915EEA6CFE2D2398769CFB77407A23A0A6190D8B325",
+                                 "nl":  "16C9102200D79F18F67CFC3959D8C48B0B071445A25AB83A2E02F49288A815BE"
+                             },
+    "07-way-of-working.md":  {
+                                 "en":  "4A77243C334F181CD0BE48555AA1FFC09EA0B8DDDE7D5D26ADEFBF2CDE075989",
+                                 "fr":  "5FF0BD6CAFCDD8D7373951244E94A2211B98777F29498A71AC83B6761DE46A99",
+                                 "nl":  "E85966F8EDA92A8CA2ABD6B8EB5FA09063F190F6DA383EEAB4CC2761305DBFB5"
+                             },
+    "08-translation-workflow.md":  {
+                                       "en":  "83C71C9FA0D3F907F78F6CE759B2A92B8EB459997DBFD95245E5FD7A7F80A2C9",
+                                       "fr":  "8807F084C2CE2287552C7CCC9563C278657C53273914A3CFFCCC129AB6950189",
+                                       "nl":  "4C1039EF17CFA9FF65B068839D2F6C54DC1550194E31BB5A3AEF5E9F9193A6C1"
+                                   }
+}

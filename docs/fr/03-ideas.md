@@ -1,0 +1,58 @@
+# 03 – Idées
+
+> Banque d'idées : chacun peut ajouter des idées, dans l'une des 3 langues. Indiquez **qui** et **quand**, et la source si c'est pertinent.
+>
+> **Sources**
+> - **[A]** « 20261113 – réflexion sur la communication » : brainstorming sur la communication du 13/11/2026. Présents : Thu Huong, Christine, Bruno, Karl, Laurent V., Dimitri, Véronique. Les commentaires de Lowie dans la marge sont indiqués par **LH**.
+> - **[B]** « Ideeën website » (Lowie, Bruno, Jente).
+>
+> Seules les idées liées au site web ont été reprises de [A].
+
+## 1. Agenda et calendrier
+- **L'agenda est difficile à lire**, sur ordinateur comme sur smartphone : le texte est trop « aggloméré ». *(A-14, Véronique)*
+- **Google Calendar téléchargeable** sur la page agenda, que les gens peuvent fusionner avec leur agenda personnel. Thu Huong va refaire le Google Calendar. *(A-6, Thu Huong)*
+  - LH : bonne idée pour le site. Il faut un bouton clair « Ajouter à mon Google Calendar » ou quelque chose de similaire.
+- **Deux niveaux d'information dans l'agenda** *(B)* :
+  1. informations publiques (ce dont les participants ont besoin) ;
+  2. informations internes (directeur de retraite, responsable des inscriptions, gestionnaire des bénévoles, cuisine, traducteur), visibles uniquement pour les bénévoles connectés.
+  - Aujourd'hui, tout le monde voit ces informations internes. Pour les personnes qui veulent s'inscrire, elles sont inutiles.
+- **Encoder l'agenda chaque année prend beaucoup de temps**, surtout la traduction en 3 langues. Rendre cela plus simple et plus rapide *(B, Bruno)* :
+  - traductions automatiques avec l'IA / DeepL ;
+  - réutilisation d'anciens textes / modèles.
+
+## 2. Inscription et paiement
+- **Chaque obstacle entre l'internaute et le bouton d'inscription freine l'inscription.** Utiliser une présentation minimaliste avec des visuels ; éventuellement placer l'agenda ou l'inscription à la prochaine activité directement sur la page d'accueil. *(A-14c, Karl)*
+- **Payer directement en ligne.** *(A-14d, Laurent et Dimitri)* Le paiement direct en ligne doit être une option, pas une obligation. *(Bruno et Lowie)*
+- **Afficher le nombre de places restantes par catégorie** (p. ex. chambre individuelle homme 8 jours, lit en dortoir femme weekend) et permettre de « réserver » une place comme on commande un produit. Cela demande d'intégrer le **« Tableau de Pascal »** dans le site. *(A-14d, Laurent)*
+  - **LH – important :** le fait que les dortoirs n'ont pas tous la même taille, que les hommes et les femmes dorment séparément, et que certaines personnes s'inscrivent pour une partie seulement de la retraite (p. ex. 5 des 10 jours) rend l'automatisation des inscriptions complexe si l'objectif est un taux d'occupation maximal. Il faudra faire des choix de conception et, une fois le système en place, il faudra éventuellement pouvoir intervenir manuellement au fur et à mesure que les inscriptions arrivent. C'est un thème important qu'il vaut mieux documenter dans un fichier séparé.
+- **Le suivi humain reste important** : les nouveaux peuvent se tromper de lieu et doivent être correctement informés. Bruno suggère de réserver le paiement direct à ceux qui ont déjà fait une retraite ; les autres attendent la confirmation du responsable des inscriptions. *(A-14e, Christine et Bruno)*
+  - LH : remarque justifiée. En fait, chaque inscription devrait probablement être approuvée manuellement, mais ce processus doit être rendu aussi facile (automatique) que possible.
+
+## 3. Message et positionnement
+- **Montrer l'éventail des formats** : pratiquer vipassana une soirée, une journée, un weekend ou une semaine (sur les retraites de deux semaines). Beaucoup de gens pensent à tort que Goenka est la seule école vipassana et que le format de dix jours est incontournable. Mettre en avant les mots-clés : vipassana, weekend, journée, soirée, retraites. *(A-7, Laurent)*
+- **Authenticité et rattachement à une lignée connue** : visible dans les récitations en pali (avec la traduction) et les chants traditionnels. *(A-8, Karl)*
+- **Ouverture à tous, y compris aux non-bouddhistes** : l'aspect religieux peut rebuter les personnes qui préfèrent l'approche plus sécularisée de Goenka ou des enseignants laïcs. Il faut donc insister simultanément sur cette ouverture. *(A-9, Bruno et Christine)*
+  - LH : bonne remarque pour le site ! L'expliquer à travers l'histoire de la tradition (householders, cf. Goenka).
+- **L'accessibilité de Dhammaramsi** est un atout clé : le centre est très accessible (le site fait penser le contraire), les prix sont très abordables et il n'y a pas de liste d'attente (contrairement à Goenka). *(A-14a, Karl)*
+
+## 4. Visuels et multimédia
+- **La photo de la page d'accueil** est peu attrayante et ne montre pas le cadre enchanteur du centre, un autre atout formidable. L'aspect « détox » du centre est sans doute un gros facteur d'inscription. *(A-14b, Véronique)*
+- **Vidéo explicative** sur les retraites vipassana. *(A-16)*
+- **Interview d'un nouveau bénévole** pour expliquer en quoi consiste le bénévolat. *(A-16, Pascal)*
+
+## 5. Référencement (SEO)
+- **Le référencement sur Google est faible**, du moins en Flandre : en tapant « vipassana », Dhamma Group arrive huitième. Tester aussi d'autres mots-clés (« méditation », …). *(A-15, Dimitri)* – LH : remarque très importante !
+
+## 6. Ressources et Dhamma talks
+- **Revoir l'onglet « Ressources »** ; rendre les Dhamma talks plus faciles à utiliser (télécharger ?). *(A-17, Thu Huong)* – LH : remarque justifiée. Mieux organiser et visualiser.
+
+## 7. Points de contact entre la communication et le site
+- **Newsletter** : transformer les envois Mailchimp actuels en une newsletter mieux mise en page ; permettre l'inscription sur le site. *(A-10, Véronique)* – LH : j'aimerais d'abord voir les envois Mailchimp existants.
+- **Réseaux sociaux** : lien vers une page ou un groupe Facebook, facile à partager ; les groupes sur Telegram, Viber et WhatsApp peuvent aider les nouveaux à s'inscrire. *(A-12, Thu Huong)* – LH : groupe Facebook !
+- **QR codes** sur les affiches et les flyers qui mènent à la bonne page du site. *(A-7)*
+
+## Nouvelles idées
+<!-- Ajoutez ici de nouvelles idées : - **Idée** – explication. *(nom, date)* -->
+
+---
+*Non repris de [A] (sans lien avec le site) : bouche à oreille et information des bénévoles (A-1), tâches des responsables des inscriptions (A-2), modèles de flyers et d'affiches, calendrier sous forme d'affiche (A-3, A-4, A-5), coopération avec les contacts à l'étranger (A-11), contacts avec les communautés bouddhistes de Belgique (A-13).*

@@ -1,0 +1,58 @@
+# 03 – Ideeën
+
+> Ideeënbank: iedereen mag ideeën toevoegen, in elk van de 3 talen. Vermeld **wie** en **wanneer**, en de bron als die relevant is.
+>
+> **Bronnen**
+> - **[A]** "20261113 – réflexion sur la communication": brainstorm over communicatie van 13/11/2026. Aanwezig: Thu Huong, Christine, Bruno, Karl, Laurent V., Dimitri, Véronique. Opmerkingen van Lowie in de marge staan aangeduid met **LH**.
+> - **[B]** "Ideeën website" (Lowie, Bruno, Jente).
+>
+> Uit [A] zijn alleen de ideeën overgenomen die over de website gaan.
+
+## 1. Agenda en kalender
+- **De agenda is moeilijk leesbaar**, op een computer en op een smartphone: de tekst is te "geagglomereerd". *(A-14, Véronique)*
+- **Downloadbare Google Calendar** op de agendapagina, die mensen kunnen samenvoegen met hun persoonlijke agenda. Thu Huong maakt de Google Calendar opnieuw. *(A-6, Thu Huong)*
+  - LH: goed idee voor de website. Er moet een duidelijke knop zijn "Toevoegen aan mijn Google Calendar" of iets dergelijks.
+- **Twee lagen agenda-informatie** *(B)*:
+  1. publieke informatie (wat deelnemers nodig hebben);
+  2. interne informatie (retraitedirecteur, registratiebeheerder, vrijwilligersmanager, keuken, vertaler), alleen zichtbaar voor vrijwilligers met een login
+  - Vandaag ziet iedereen deze interne informatie. Voor wie wil inschrijven, is ze nutteloos
+- **Elk jaar de agenda invoeren kost veel tijd**, zeker de vertaling naar 3 talen. Dit eenvoudiger en sneller maken *(B, Bruno)*:
+  - automatische vertalingen met AI / DeepL;
+  - hergebruik van oude teksten / sjablonen
+
+## 2. Inschrijven en betalen
+- **Elk obstakel tussen de bezoeker en de inschrijfknop remt de inschrijving af.** Gebruik een minimalistische presentatie met beelden; zet eventueel de agenda of de inschrijving voor de volgende activiteit direct op de homepage. *(A-14c, Karl)*
+- **Direct online betalen.** *(A-14d, Laurent en Dimitri)* Direct online betalen moet een optie zijn maar geen verplichting. *(Bruno en Lowie)*
+- **Het aantal resterende plaatsen per categorie tonen** (bv. eenpersoonskamer man 8 dagen, bed in slaapzaal vrouw weekend) en mensen een plaats laten "reserveren" zoals je een product bestelt. Daarvoor moet het **"Tableau de Pascal"** in de site geïntegreerd worden. *(A-14d, Laurent)*
+  - **LH – belangrijk:** het feit dat de slaapzalen niet even groot zijn, dat mannen en vrouwen apart slapen en dat sommige mensen inschrijven voor maar een deel van de retraite (bv. 5 van de 10 dagen), maakt het automatiseren van de inschrijvingen complex als het doel een maximale bezetting is. Er zullen ontwerpkeuzes gemaakt moeten worden, en eens het systeem op poten staat, moet er eventueel de mogelijkheid zijn om manueel in te grijpen naarmate de inschrijvingen binnenkomen. Dit is een belangrijk thema dat best in een apart bestand gedocumenteerd wordt.
+- **Menselijke opvolging blijft belangrijk**: nieuwkomers kunnen zich vergissen van locatie en moeten correct geïnformeerd worden. Bruno stelt voor om direct betalen alleen toe te laten voor wie al een retraite gedaan heeft; anderen wachten op de bevestiging van de inschrijvingscoördinator. *(A-14e, Christine en Bruno)*
+  - LH: terechte opmerking. Eigenlijk moet elke inschrijving waarschijnlijk manueel goedgekeurd worden, maar dat proces moet zo eenvoudig (automatisch) mogelijk gemaakt worden. Een mogelijkheid is bv. dat nieuwkomers gedetecteerd worden en deze een aparte email of pagina te zien krijgen die ze aandachtig moeten lezen en goedkeuren alvorens ze het inschrijvingsproces kunnen voltooien.
+
+## 3. Boodschap en positionering
+- **Het gamma aan formats tonen**: vipassana beoefenen tijdens een avond, een dag, een weekend of een week (binnen de retraites van twee weken). Veel mensen denken ten onrechte dat Goenka de enige vipassana-school is en dat het 10-dagenformaat onvermijdelijk is. Zoekwoorden in de verf zetten: vipassana, weekend, dag, avond, retraites. *(A-7, Laurent)*
+- **Authenticiteit en verbondenheid met een gekende lijn**: zichtbaar in de Pāli-recitaties (met de vertaling erbij) en de traditionele gezangen. *(A-8, Karl)*
+- **Openheid voor iedereen, ook voor niet-boeddhisten**: het religieuze aspect kan mensen afschrikken die de meer seculiere aanpak van Goenka of van lekenleraren verkiezen. Benadruk daarom tegelijk die openheid. *(A-9, Bruno en Christine)*
+  - LH: goede opmerking voor de website! Uitleggen aan de hand van de geschiedenis van de traditie (householders, cf. Goenka)
+- **De toegankelijkheid van Dhammaramsi** is een belangrijke troef: het centrum is heel toegankelijk (de site doet het tegendeel vermoeden), de prijzen zijn erg betaalbaar en er is geen wachtlijst (in tegenstelling tot Goenka). *(A-14a, Karl)*
+
+## 4. Beeld en multimedia
+- **De foto op de homepage** is weinig aantrekkelijk en toont de prachtige omgeving van het centrum niet, nochtans een andere grote troef. Het "detox"-aspect van het centrum is waarschijnlijk een belangrijke reden om in te schrijven. *(A-14b, Véronique)*
+- **Uitlegvideo** over vipassana-retraites. *(A-16)*
+- **Interview met een nieuwe vrijwilliger** om uit te leggen wat vrijwilligerswerk inhoudt. *(A-16, Pascal)*
+
+## 5. Vindbaarheid (SEO)
+- **De positie in Google is zwak**, toch in Vlaanderen: bij "vipassana" staat Dhamma Group op de 8e plaats. Ook andere zoekwoorden testen ("meditatie", …). *(A-15, Dimitri)* – LH: heel belangrijke opmerking!
+
+## 6. Bronnen en Dhamma-talks
+- **Het tabblad "Bronnen" herzien**; Dhamma-talks makkelijker bruikbaar maken (downloaden?). *(A-17, Thu Huong)* – LH: terechte opmerking. Beter organiseren en visualiseren.
+
+## 7. Raakvlakken tussen communicatie en de website
+- **Nieuwsbrief**: de huidige Mailchimp-mails omvormen tot een beter opgemaakte nieuwsbrief; inschrijven mogelijk maken op de site. *(A-10, Véronique)* – LH: de bestaande Mailchimp-mails zou ik graag eens zien.
+- **Sociale media**: link naar een Facebookpagina of -groep, makkelijk te delen; groepen op Telegram, Viber en WhatsApp kunnen nieuwkomers helpen inschrijven. *(A-12, Thu Huong)* – LH: Facebookgroep!
+- **QR-codes** op affiches en flyers die naar de juiste pagina op de site leiden. *(A-7)*
+
+## Nieuwe ideeën
+<!-- Voeg hier nieuwe ideeën toe: - **Idee** – uitleg. *(naam, datum)* -->
+
+---
+*Niet overgenomen uit [A] (niet website-gerelateerd): mond-tot-mondreclame en vrijwilligers informeren (A-1), taken van de inschrijvingscoördinatoren (A-2), sjablonen voor flyers en affiches, kalender als affiche (A-3, A-4, A-5), samenwerking met contacten in het buitenland (A-11), contact met boeddhistische gemeenschappen in België (A-13).*
