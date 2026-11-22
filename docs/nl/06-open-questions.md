@@ -24,6 +24,7 @@
 
 ## Agenda en communicatie
 15. De Google Calendar van Thu Huong: wat komt erin, en kan die gekoppeld worden aan de agenda van de website (of moet de website de bron worden)?
+    - Voorstel: de website wordt de bron, zie D8 in [05 – Beslissingen](05-decisions.md). Nog na te gaan met Thu Huong: wat staat er vandaag in haar Google Calendar, en is die nog nodig naast de feed van de website?
 16. Kunnen we de bestaande Mailchimp-mails zien?
 17. Is er een Facebookpagina of -groep, of andere socialemedia-accounts? Wie beheert die?
 18. Welke interne informatie per evenement mag alleen zichtbaar zijn voor vrijwilligers?
