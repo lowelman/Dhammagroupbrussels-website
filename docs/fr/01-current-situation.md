@@ -46,6 +46,11 @@ Le menu est grand et profond. La navigation complète apparaît deux fois dans l
   - l'enseignement est gratuit ; un don (dāna) à l'enseignant est d'usage.
 - Dons : ordre permanent vers le compte de Dhamma Group asbl (sur la page des dons).
 
+## Pages de retraite
+- Les pages de retraite (p. ex. https://dhammagroupbrussels.be/en/abhidhammaretreat/) contiennent des informations qui ne sont en réalité destinées ou utiles qu'aux collaborateurs internes du centre (bénévoles), et non aux visiteurs qui veulent participer à la retraite.
+- Ces informations internes sont mélangées aux informations pour les participants. La page devient ainsi plus longue et plus confuse pour les visiteurs.
+- **Souhaité :** séparer les informations. Les informations internes doivent être visibles uniquement pour les bénévoles, dans un encadré clairement séparé.
+
 ## Problèmes principaux (résumé)
 1. Look dépassé, pas adapté aux mobiles.
 2. Trop complexe : grand menu, trop d'étapes avant le bouton d'inscription.
@@ -54,3 +59,4 @@ Le menu est grand et profond. La navigation complète apparaît deux fois dans l
 5. Traduire le contenu en 3–4 langues demande beaucoup de travail manuel.
 6. Petits bugs : texte de cookies cassé, texte isolé, liens obsolètes.
 7. Faible référencement sur Google (8e pour « vipassana » en Flandre – voir [03 – Idées](03-ideas.md)).
+8. Les pages de retraite mélangent les informations internes pour les bénévoles et les informations pour les participants.

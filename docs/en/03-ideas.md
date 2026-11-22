@@ -16,6 +16,8 @@
   1. public information (what participants need);
   2. internal information (retreat director, registration coordinator, volunteer manager, kitchen, translator), visible only to volunteers with a login.
   - Today this internal information is shown to everyone, which is useless for people who want to register.
+  - The same applies to the retreat pages (e.g. https://dhammagroupbrussels.be/en/abhidhammaretreat/): internal information is mixed in with the information for participants. On the new site, the internal information goes into a clearly separate box that only volunteers can see. *(LH, 2026-11-21)*
+  - Possible technical solutions: a login for volunteers (the box only appears after logging in), or a separate internal page per retreat that can only be reached with a login. To be chosen in the technical phase.
 - **Entering the agenda every year takes a lot of time**, especially translating it into 3 languages. Make it simpler and faster *(B, Bruno)*:
   - automatic translation with AI / DeepL;
   - reuse of old texts / templates.
@@ -42,6 +44,18 @@
 
 ## 5. Findability (SEO)
 - **Google ranking is weak**, at least in Flanders: searching "vipassana" puts Dhamma Group 8th. Test other keywords too ("meditation", …). *(A-15, Dimitri)* – LH: very important point!
+
+### List of keywords
+Keywords to be worked into the website later (in titles, texts and SEO settings), so that the site is found when people search for them. Feel free to add to the list. *(LH, 2026-11-22)*
+- Vipassana
+- Vipassana retraite
+- stilteretraite
+- stilte meditatie
+- stiltebezinning
+- Mahasi Sayadaw
+- weekend, dag, avond, retraites (combined with vipassana) *(A-7, Laurent)*
+
+> **Note – keywords differ per language.** People search with different words in each language. A French speaker, for example, searches for "retraite de silence", not for a literal translation of "stilteretraite". This list must therefore not simply be translated word for word: each language (NL, FR, EN, possibly DE) needs its own list, ideally put together or checked by a native speaker of that language. *(LH, 2026-11-22)*
 
 ## 6. Resources and Dhamma talks
 - **Rework the "Resources" tab**; make Dhamma talks easier to use (download?). *(A-17, Thu Huong)* – LH: valid point. Organise and visualise better.

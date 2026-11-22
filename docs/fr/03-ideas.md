@@ -16,6 +16,8 @@
   1. informations publiques (ce dont les participants ont besoin) ;
   2. informations internes (directeur de retraite, responsable des inscriptions, gestionnaire des bénévoles, cuisine, traducteur), visibles uniquement pour les bénévoles connectés.
   - Aujourd'hui, tout le monde voit ces informations internes. Pour les personnes qui veulent s'inscrire, elles sont inutiles.
+  - C'est aussi le cas sur les pages de retraite (p. ex. https://dhammagroupbrussels.be/en/abhidhammaretreat/) : des informations internes s'y trouvent mélangées aux informations pour les participants. Sur le nouveau site, les informations internes seront placées dans un encadré clairement séparé, visible uniquement par les bénévoles. *(LH, 2026-11-21)*
+  - Solutions techniques possibles : une connexion pour les bénévoles (l'encadré n'apparaît qu'après la connexion), ou une page interne séparée par retraite, accessible uniquement avec un identifiant. À choisir lors de la phase technique.
 - **Encoder l'agenda chaque année prend beaucoup de temps**, surtout la traduction en 3 langues. Rendre cela plus simple et plus rapide *(B, Bruno)* :
   - traductions automatiques avec l'IA / DeepL ;
   - réutilisation d'anciens textes / modèles.
@@ -42,6 +44,18 @@
 
 ## 5. Référencement (SEO)
 - **Le référencement sur Google est faible**, du moins en Flandre : en tapant « vipassana », Dhamma Group arrive huitième. Tester aussi d'autres mots-clés (« méditation », …). *(A-15, Dimitri)* – LH : remarque très importante !
+
+### Liste de mots-clés
+Mots-clés à intégrer plus tard sur le site (dans les titres, les textes et les réglages SEO), pour que le site soit trouvé quand les gens les recherchent. N'hésitez pas à compléter la liste. *(LH, 2026-11-22)*
+- Vipassana
+- Vipassana retraite
+- stilteretraite
+- stilte meditatie
+- stiltebezinning
+- Mahasi Sayadaw
+- weekend, dag, avond, retraites (en combinaison avec vipassana) *(A-7, Laurent)*
+
+> **Attention – les mots-clés diffèrent selon la langue.** Dans chaque langue, les gens cherchent avec d'autres mots. Un francophone cherche par exemple « retraite de silence », et non une traduction littérale de « stilteretraite ». Cette liste ne peut donc pas simplement être traduite mot à mot : chaque langue (NL, FR, EN, éventuellement DE) a besoin de sa propre liste, idéalement composée ou relue par une personne de langue maternelle. *(LH, 2026-11-22)*
 
 ## 6. Ressources et Dhamma talks
 - **Revoir l'onglet « Ressources »** ; rendre les Dhamma talks plus faciles à utiliser (télécharger ?). *(A-17, Thu Huong)* – LH : remarque justifiée. Mieux organiser et visualiser.

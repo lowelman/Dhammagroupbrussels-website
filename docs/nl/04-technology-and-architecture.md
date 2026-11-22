@@ -42,6 +42,29 @@ Deze vereisten zijn het meest complexe deel van het project. De keuze van de ins
 - **Staging / testsite**: een kopie van de site om wijzigingen te testen voor ze live gaan. Veel hostingproviders bieden dit aan.
 - **Productie**: de live site.
 
+## Bouwen terwijl de huidige site blijft draaien
+**Kan de nieuwe site met hetzelfde bestaande account gebouwd worden, terwijl de huidige site online blijft tot de nieuwe klaar is?**
+
+**Ja.** Dat is zelfs de gebruikelijke werkwijze. Belangrijk: we bouwen **niet in dezelfde WordPress-installatie** als de live site, maar in een **aparte kopie** binnen hetzelfde hosting- of WordPress-account. De bezoekers zien al die tijd gewoon de huidige site.
+
+Mogelijke manieren (welke kan, hangt af van het soort hosting → zie open vraag 5 in [06 – Open vragen](06-open-questions.md)):
+
+| Manier | Hoe | Opmerkingen |
+|---|---|---|
+| **1. Stagingsite van de hostingprovider** (voorkeur) | Veel hostingproviders (en WordPress.com vanaf het Business-abonnement) maken met één klik een kopie van de site op een apart testadres. Daar bouwen we de nieuwe site. Bij de lancering wordt de staging met één klik naar de live site "gepusht". | Eenvoudigst; database en bestanden worden in één keer overgezet. |
+| **2. Tweede WordPress-installatie op een subdomein** | Bv. `nieuw.dhammagroupbrussels.be` op hetzelfde hostingpakket. Bij de lancering wordt de nieuwe site naar het hoofddomein verhuisd (met een migratieplugin, bv. *Duplicator*, *All-in-One WP Migration* of *WP Migrate*). | Kan bij bijna elk hostingpakket. Bij het verhuizen moeten de adressen (URL's) in de database aangepast worden; de migratieplugins doen dat automatisch. |
+| **3. Lokaal bouwen (Docker), daarna overzetten** | Eerst bouwen op de eigen computer, dan met een migratieplugin naar de staging of het subdomein brengen om samen te testen. | Combineert goed met 1 of 2 (zie fase 4 in [07 – Werkwijze](07-way-of-working.md)). |
+
+Afgeraden: de nieuwe site bouwen **in de live installatie zelf** (nieuw thema, nieuwe plugins, nieuwe pagina's naast de oude). Dan zien bezoekers halve wijzigingen, kunnen plugins de huidige site breken, en raken oude en nieuwe inhoud door elkaar.
+
+Aandachtspunten:
+- **Testsite afschermen**: met een wachtwoord en "niet indexeren door zoekmachines", zodat Google de testsite niet als dubbele inhoud oppikt en bezoekers er niet per ongeluk op belanden.
+- **Inhoud die intussen op de oude site verandert** (bv. nieuwe agenda-items) moet ook op de nieuwe site komen. Afspraak nodig: kort voor de lancering een **inhoudsstop** op de oude site, of de laatste wijzigingen manueel overnemen.
+- **Betalingen testen** in de *testmodus* van de betaalprovider (bv. Mollie), zodat er geen echte betalingen gebeuren.
+- **Back-up** van de huidige site vlak voor de lancering, zodat we kunnen terugkeren als er iets misloopt.
+- **Oude URL's doorverwijzen** (redirects) naar de nieuwe pagina's bij de lancering, om de positie in Google te behouden.
+- Plugins of thema's met een betalende **licentie** zijn soms gebonden aan één domein; nakijken of de licentie ook op de staging/het subdomein werkt.
+
 ## Docker voor lokale ontwikkeling
 Voor lokale WordPress-ontwikkeling zijn **twee containers** de beste keuze:
 1. **WordPress** (PHP + webserver)

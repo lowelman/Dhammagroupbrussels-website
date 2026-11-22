@@ -46,6 +46,11 @@ Het menu is groot en diep. De volledige navigatie staat twee keer in de opmaak v
   - het onderricht is gratis; een gift (dāna) aan de leraar is gebruikelijk.
 - Giften: doorlopende opdracht naar de rekening van Dhamma Group vzw (op de giftenpagina).
 
+## Retraitepagina's
+- Op de retraitepagina's (bv. https://dhammagroupbrussels.be/en/abhidhammaretreat/) staat informatie die eigenlijk alleen bedoeld of nuttig is voor de interne medewerkers van het centrum (vrijwilligers), en niet voor bezoekers die aan de retraite willen deelnemen.
+- Die interne informatie staat gemengd tussen de informatie voor deelnemers. Dat maakt de pagina langer en verwarrender voor bezoekers.
+- **Gewenst:** de informatie splitsen. De interne informatie moet alleen zichtbaar zijn voor vrijwilligers, in een duidelijk apart vak.
+
 ## Belangrijkste problemen (samenvatting)
 1. Verouderde look, niet geschikt voor mobiel.
 2. Te complex: groot menu, te veel stappen tot de inschrijfknop.
@@ -54,3 +59,4 @@ Het menu is groot en diep. De volledige navigatie staat twee keer in de opmaak v
 5. Inhoud vertalen naar 3–4 talen is veel handwerk.
 6. Kleine fouten: kapotte cookietekst, losse tekst, verouderde links.
 7. Zwakke positie in Google (8e voor "vipassana" in Vlaanderen – zie [03 – Ideeën](03-ideas.md)).
+8. Retraitepagina's mengen interne informatie voor vrijwilligers met informatie voor deelnemers.

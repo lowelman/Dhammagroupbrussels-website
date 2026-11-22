@@ -33,7 +33,7 @@ Priorité : **Must** (essentiel) · **Should** (important) · **Could** (souhait
 | R8 | Variantes de prix (dortoir / chambre individuelle, durée du séjour) | Must |
 | R9 | Capacité par catégorie et affichage des places restantes | Should |
 | R10 | Inscriptions approuvées par le coordinateur des inscriptions, de façon aussi automatisée que possible | Must |
-| R11 | Informations internes par événement, visibles uniquement pour les bénévoles connectés | Should |
+| R11 | Informations internes par événement (p. ex. sur les pages de retraite), visibles uniquement pour les bénévoles connectés, dans un encadré clairement séparé des informations pour les participants (voir [01 – Situation actuelle](01-current-situation.md#pages-de-retraite)) | Should |
 | R12 | Site multilingue : FR, NL, EN (DE ?) avec aide à la traduction (IA / DeepL) | Must |
 | R13 | Modèles / réutilisation des événements et textes de l'année précédente | Should |
 | R14 | Inscription à la newsletter | Could |

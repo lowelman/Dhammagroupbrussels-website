@@ -9,7 +9,7 @@
 4. Who will maintain the content afterwards (agenda, pages, translations)?
 
 ## Current website
-5. Where is the site hosted, and who has the login (hosting, domain name, WordPress admin)?
+5. Where is the site hosted, and who has the login (hosting, domain name, WordPress admin)? Is it WordPress.com or a separate hosting plan (which provider and which plan)? Does it offer a **staging feature**, or can we create a **subdomain** with a second WordPress installation? (needed to build the new site while the current one keeps running, see [04 – Technology and architecture](04-technology-and-architecture.md))
 6. Which multilingual plugin is used (WPML or Polylang)? Is it a paid licence?
 7. Are there statistics (Google Analytics, Jetpack stats) on visits?
 8. Does the site have to stay in 4 languages (FR, NL, EN, DE), or is German no longer needed?

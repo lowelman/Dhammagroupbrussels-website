@@ -42,6 +42,29 @@ These requirements are the most complex part of the project. The choice of regis
 - **Staging / test site**: a copy of the site to test changes before they go live. Many hosting providers offer this.
 - **Production**: the live site.
 
+## Building while the current site keeps running
+**Can the new site be built with the same existing account, while the current site stays online until the new one is ready?**
+
+**Yes.** That is actually the usual way of working. Important: we do **not** build **in the same WordPress installation** as the live site, but in a **separate copy** within the same hosting or WordPress account. Visitors keep seeing the current site the whole time.
+
+Possible approaches (which one is possible depends on the type of hosting → see open question 5 in [06 – Open questions](06-open-questions.md)):
+
+| Approach | How | Remarks |
+|---|---|---|
+| **1. Staging site from the hosting provider** (preferred) | Many hosting providers (and WordPress.com from the Business plan up) create a copy of the site on a separate test address with one click. We build the new site there. At launch, the staging site is "pushed" to the live site with one click. | Simplest; database and files are transferred in one go. |
+| **2. Second WordPress installation on a subdomain** | E.g. `nieuw.dhammagroupbrussels.be` on the same hosting plan. At launch, the new site is moved to the main domain (with a migration plugin, e.g. *Duplicator*, *All-in-One WP Migration* or *WP Migrate*). | Possible with almost any hosting plan. When moving, the addresses (URLs) in the database must be updated; the migration plugins do this automatically. |
+| **3. Build locally (Docker), then transfer** | First build on your own computer, then bring it to the staging site or subdomain with a migration plugin to test together. | Combines well with 1 or 2 (see phase 4 in [07 – Way of working](07-way-of-working.md)). |
+
+Not recommended: building the new site **in the live installation itself** (new theme, new plugins, new pages next to the old ones). Visitors would then see half-finished changes, plugins could break the current site, and old and new content would get mixed up.
+
+Points of attention:
+- **Shield the test site**: with a password and "discourage search engines from indexing", so that Google does not pick up the test site as duplicate content and visitors do not end up there by accident.
+- **Content that changes on the old site in the meantime** (e.g. new agenda items) must also be added to the new site. An agreement is needed: a **content freeze** on the old site shortly before launch, or copying the latest changes over manually.
+- **Test payments** in the *test mode* of the payment provider (e.g. Mollie), so that no real payments are made.
+- **Back up** the current site just before launch, so we can go back if something goes wrong.
+- **Redirect old URLs** to the new pages at launch, to keep the Google ranking.
+- Plugins or themes with a paid **licence** are sometimes tied to one domain; check whether the licence also works on the staging site/subdomain.
+
 ## Docker for local development
 For local WordPress development, **two containers** are the best choice:
 1. **WordPress** (PHP + web server)

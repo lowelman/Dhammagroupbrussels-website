@@ -16,6 +16,8 @@
   1. publieke informatie (wat deelnemers nodig hebben);
   2. interne informatie (retraitedirecteur, registratiebeheerder, vrijwilligersmanager, keuken, vertaler), alleen zichtbaar voor vrijwilligers met een login
   - Vandaag ziet iedereen deze interne informatie. Voor wie wil inschrijven, is ze nutteloos
+  - Dit geldt ook voor de retraitepagina's (bv. https://dhammagroupbrussels.be/en/abhidhammaretreat/): daar staat interne informatie tussen de informatie voor deelnemers. Op de nieuwe site komt de interne informatie in een duidelijk apart vak, dat alleen vrijwilligers zien. *(LH, 2026-11-21)*
+  - Mogelijke technische oplossingen: een login voor vrijwilligers (het vak verschijnt pas na het inloggen), of een aparte interne pagina per retraite die alleen met een login bereikbaar is. Te kiezen in de technische fase.
 - **Elk jaar de agenda invoeren kost veel tijd**, zeker de vertaling naar 3 talen. Dit eenvoudiger en sneller maken *(B, Bruno)*:
   - automatische vertalingen met AI / DeepL;
   - hergebruik van oude teksten / sjablonen
@@ -42,6 +44,18 @@
 
 ## 5. Vindbaarheid (SEO)
 - **De positie in Google is zwak**, toch in Vlaanderen: bij "vipassana" staat Dhamma Group op de 8e plaats. Ook andere zoekwoorden testen ("meditatie", …). *(A-15, Dimitri)* – LH: heel belangrijke opmerking!
+
+### Lijst met zoekwoorden (keywords)
+Zoekwoorden die later op de website verwerkt worden (in titels, teksten en SEO-instellingen), zodat de site gevonden wordt wanneer mensen hierop zoeken. Vul de lijst gerust aan. *(LH, 2026-11-22)*
+- Vipassana
+- Vipassana retraite
+- stilteretraite
+- stilte meditatie
+- stiltebezinning
+- Mahasi Sayadaw
+- weekend, dag, avond, retraites (in combinatie met vipassana) *(A-7, Laurent)*
+
+> **Let op – zoekwoorden verschillen per taal.** Mensen zoeken in elke taal met andere woorden. Een Franstalige zoekt bijvoorbeeld op "retraite de silence" en niet op een letterlijke vertaling van "stilteretraite". Deze lijst mag daarom niet zomaar woord voor woord vertaald worden: per taal (NL, FR, EN, eventueel DE) is een eigen lijst nodig, best samengesteld of nagekeken door iemand die die taal als moedertaal spreekt. *(LH, 2026-11-22)*
 
 ## 6. Bronnen en Dhamma-talks
 - **Het tabblad "Bronnen" herzien**; Dhamma-talks makkelijker bruikbaar maken (downloaden?). *(A-17, Thu Huong)* – LH: terechte opmerking. Beter organiseren en visualiseren.

@@ -33,7 +33,7 @@ Priority: **Must** (essential) · **Should** (important) · **Could** (nice to h
 | R8 | Price variants (dormitory / single room, duration of stay) | Must |
 | R9 | Capacity per category and display of remaining places | Should |
 | R10 | Registrations approved by the registration coordinator, as automated as possible | Must |
-| R11 | Internal event information visible only to volunteers with a login | Should |
+| R11 | Internal event information (e.g. on the retreat pages), visible only to volunteers with a login, in a clearly separate box, apart from the information for participants (see [01 – Current situation](01-current-situation.md#retreat-pages)) | Should |
 | R12 | Multilingual site: FR, NL, EN (DE?) with translation help (AI / DeepL) | Must |
 | R13 | Templates / reuse of previous year's events and texts | Should |
 | R14 | Newsletter sign-up | Could |

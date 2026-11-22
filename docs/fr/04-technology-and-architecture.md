@@ -42,6 +42,29 @@ Ces exigences sont la partie la plus complexe du projet. Le choix du plugin d'in
 - **Staging / site de test** : une copie du site pour tester les modifications avant leur mise en ligne. Beaucoup d'hébergeurs le proposent.
 - **Production** : le site en ligne.
 
+## Construire pendant que le site actuel reste en ligne
+**Le nouveau site peut-il être construit avec le même compte existant, pendant que le site actuel reste en ligne jusqu'à ce que le nouveau soit prêt ?**
+
+**Oui.** C'est même la façon de faire habituelle. Important : nous ne construisons **pas dans la même installation WordPress** que le site en ligne, mais dans une **copie séparée** au sein du même compte d'hébergement ou WordPress. Pendant tout ce temps, les visiteurs voient simplement le site actuel.
+
+Méthodes possibles (laquelle est possible dépend du type d'hébergement → voir la question ouverte 5 dans [06 – Questions ouvertes](06-open-questions.md)) :
+
+| Méthode | Comment | Remarques |
+|---|---|---|
+| **1. Site de staging de l'hébergeur** (préférence) | Beaucoup d'hébergeurs (et WordPress.com à partir de l'abonnement Business) créent en un clic une copie du site sur une adresse de test séparée. Nous y construisons le nouveau site. Au lancement, le staging est « poussé » vers le site en ligne en un clic. | Le plus simple ; la base de données et les fichiers sont transférés en une fois. |
+| **2. Deuxième installation WordPress sur un sous-domaine** | P. ex. `nieuw.dhammagroupbrussels.be` sur le même hébergement. Au lancement, le nouveau site est déplacé vers le domaine principal (avec un plugin de migration, p. ex. *Duplicator*, *All-in-One WP Migration* ou *WP Migrate*). | Possible avec presque tous les hébergements. Lors du déplacement, les adresses (URL) dans la base de données doivent être adaptées ; les plugins de migration le font automatiquement. |
+| **3. Construire en local (Docker), puis transférer** | D'abord construire sur son propre ordinateur, puis transférer vers le staging ou le sous-domaine avec un plugin de migration pour tester ensemble. | Se combine bien avec 1 ou 2 (voir la phase 4 dans [07 – Méthode de travail](07-way-of-working.md)). |
+
+Déconseillé : construire le nouveau site **dans l'installation en ligne elle-même** (nouveau thème, nouveaux plugins, nouvelles pages à côté des anciennes). Les visiteurs verraient alors des modifications à moitié faites, des plugins pourraient casser le site actuel, et l'ancien et le nouveau contenu se mélangeraient.
+
+Points d'attention :
+- **Protéger le site de test** : avec un mot de passe et « demander aux moteurs de recherche de ne pas indexer », pour que Google ne considère pas le site de test comme du contenu dupliqué et que les visiteurs n'y arrivent pas par erreur.
+- **Le contenu qui change entre-temps sur l'ancien site** (p. ex. de nouvelles activités dans l'agenda) doit aussi être ajouté au nouveau site. Un accord est nécessaire : un **gel du contenu** sur l'ancien site peu avant le lancement, ou reprendre manuellement les dernières modifications.
+- **Tester les paiements** dans le *mode test* du prestataire de paiement (p. ex. Mollie), pour qu'aucun vrai paiement ne soit effectué.
+- **Sauvegarde** du site actuel juste avant le lancement, pour pouvoir revenir en arrière si quelque chose se passe mal.
+- **Rediriger les anciennes URL** (redirections) vers les nouvelles pages au lancement, pour conserver le référencement sur Google.
+- Les plugins ou thèmes avec une **licence** payante sont parfois liés à un seul domaine ; vérifier si la licence fonctionne aussi sur le staging/le sous-domaine.
+
 ## Docker pour le développement local
 Pour le développement WordPress en local, **deux conteneurs** sont le meilleur choix :
 1. **WordPress** (PHP + serveur web)

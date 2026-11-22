@@ -33,7 +33,7 @@ Prioriteit: **Must** (essentieel) · **Should** (belangrijk) · **Could** (leuk 
 | R8 | Prijsvarianten (slaapzaal / eenpersoonskamer, duur van het verblijf) | Must |
 | R9 | Capaciteit per categorie en weergave van de resterende plaatsen | Should |
 | R10 | Inschrijvingen goedgekeurd door de inschrijvingscoördinator, zo geautomatiseerd mogelijk | Must |
-| R11 | Interne informatie per evenement, alleen zichtbaar voor vrijwilligers met een login | Should |
+| R11 | Interne informatie per evenement (bv. op de retraitepagina's), alleen zichtbaar voor vrijwilligers met een login, in een duidelijk apart vak, gescheiden van de informatie voor deelnemers (zie [01 – Huidige situatie](01-current-situation.md#retraitepaginas)) | Should |
 | R12 | Meertalige site: FR, NL, EN (DE?) met vertaalhulp (AI / DeepL) | Must |
 | R13 | Sjablonen / hergebruik van evenementen en teksten van vorig jaar | Should |
 | R14 | Inschrijving op de nieuwsbrief | Could |

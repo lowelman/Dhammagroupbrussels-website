@@ -9,7 +9,7 @@
 4. Wie onderhoudt achteraf de inhoud (agenda, pagina's, vertalingen)?
 
 ## Huidige website
-5. Waar wordt de site gehost, en wie heeft de logins (hosting, domeinnaam, WordPress-beheer)?
+5. Waar wordt de site gehost, en wie heeft de logins (hosting, domeinnaam, WordPress-beheer)? Is het WordPress.com of een eigen hostingpakket (welke provider en welk abonnement)? Biedt het een **stagingfunctie** of kunnen we een **subdomein** met een tweede WordPress-installatie aanmaken? (nodig om de nieuwe site te bouwen terwijl de huidige blijft draaien, zie [04 – Technologie en architectuur](04-technology-and-architecture.md))
 6. Welke meertaligheidsplugin wordt gebruikt (WPML of Polylang)? Is het een betalende licentie?
 7. Zijn er statistieken (Google Analytics, Jetpack-statistieken) over de bezoeken?
 8. Moet de site in 4 talen blijven (FR, NL, EN, DE), of is Duits niet meer nodig?
