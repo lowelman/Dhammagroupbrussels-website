@@ -67,6 +67,13 @@ Zoekwoorden die later op de website verwerkt worden (in titels, teksten en SEO-i
 
 ## Nieuwe ideeën
 <!-- Voeg hier nieuwe ideeën toe: - **Idee** – uitleg. *(naam, datum)* -->
+- **Snelle verbeteringen aan de huidige site**, nog voor de nieuwe site klaar is (bevindingen uit de pluginlijst, zie [01 – Huidige situatie](01-current-situation.md)). *(pluginlijst, 2026-11-28)*
+  - De **PHP-versie** laten optrekken bij de hosting (veiligheid; drie PublishPress-plugins kunnen nu niet bijwerken). Eerst een back-up maken.
+  - **Query Monitor** uitschakelen: een ontwikkelaarstool die niet actief hoeft te zijn op de live site.
+  - **Yoast SEO** activeren en de basisinstellingen invullen (titels, beschrijvingen, sitemap): de plugin is al geïnstalleerd maar staat uit. Kan helpen voor de positie in Google (zie 5. Vindbaarheid).
+  - De kapotte placeholder `[cookies_policy_link]` in de Nederlandse cookiebanner herstellen.
+  - De back-ups van **UpdraftPlus** vaker laten lopen: nu gebeurt dat maar één keer per maand. Bv. de database wekelijks en de bestanden maandelijks.
+  - **Externe opslag koppelen aan UpdraftPlus**: nu staan de back-ups alleen op de webserver. Gratis te koppelen: Google Drive of Dropbox, best met een account van de vzw (niet van een individuele vrijwilliger). Eerst afspreken wie toegang krijgt tot dat account. Dit is de belangrijkste snelle verbetering: zonder externe kopie is er bij een crash of hack geen back-up meer.
 
 ---
 *Niet overgenomen uit [A] (niet website-gerelateerd): mond-tot-mondreclame en vrijwilligers informeren (A-1), taken van de inschrijvingscoördinatoren (A-2), sjablonen voor flyers en affiches, kalender als affiche (A-3, A-4, A-5), samenwerking met contacten in het buitenland (A-11), contact met boeddhistische gemeenschappen in België (A-13).*

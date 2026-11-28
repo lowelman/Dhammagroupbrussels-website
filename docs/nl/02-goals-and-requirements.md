@@ -41,6 +41,7 @@ Prioriteit: **Must** (essentieel) · **Should** (belangrijk) · **Could** (leuk 
 | R16 | Gebruiksvriendelijke bronnensectie (Dhamma-talks beluisteren / downloaden) | Should |
 | R17 | GDPR-conform (privacy, een cookiebanner die werkt) | Must |
 | R18 | Inhoud kan onderhouden worden door niet-technische vrijwilligers | Must |
+| R19 | Veilig en onderhouden: recente PHP-versie, WordPress en plugins up-to-date, automatische back-ups die ook buiten de server bewaard worden, geen ontwikkelaarstools actief op de live site (zie de pluginlijst in [01 – Huidige situatie](01-current-situation.md)) | Must |
 
 ## Buiten scope (voorlopig)
 - Gedrukte communicatie (affiches, flyers) – behalve een QR-code die naar de site leidt.

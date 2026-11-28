@@ -3,12 +3,46 @@
 > Analyse van https://dhammagroupbrussels.be/ op 2026-11-20. Voeg bevindingen hieronder toe, met bron en datum.
 
 ## Technologie
-- **CMS:** WordPress.
+- **CMS:** WordPress, versie **6.8.13** (beheerpaneel, 2026-11-22).
+- **Onderhoud:** er staan **11 updates** open in het beheerpaneel (2026-11-22). De site wordt dus waarschijnlijk niet regelmatig bijgewerkt. Welke updates het zijn: nog te bekijken.
 - **Thema:** het "Rara"-thema (vermeld in de footer). Gedateerde look, slechte ervaring op mobiel.
-- **Talen:** Frans, Nederlands, Engels, Duits (taalkeuzemenu). Waarschijnlijk beheerd met een meertaligheidsplugin (WPML of Polylang – te bevestigen). De Nederlandse site heeft een andere menustructuur en andere URL's dan de Franse.
-- **Andere plugins (afgeleid):** Jetpack (CDN voor afbeeldingen), een cookieplugin (de Nederlandse banner toont een kapotte placeholder `[cookies_policy_link]`).
+- **Talen:** Frans, Nederlands, Engels, Duits (taalkeuzemenu). Beheerd met de gratis versie van **Polylang** (bevestigd in het beheerpaneel, 2026-11-28; zie "Geïnstalleerde plugins" hieronder). De Nederlandse site heeft een andere menustructuur en andere URL's dan de Franse.
+- **Jetpack:** bevestigd in het beheerpaneel (2026-11-22). Levert o.a. het CDN voor afbeeldingen en de bezoekersstatistieken ("Stats"). Die statistieken kunnen tonen welke pagina's het meest bezocht worden.
+- **Eigen inhoudstypes:** het beheerpaneel heeft de menu-items **Bibliotheque** en **Audiotheque** (2026-11-22). Dat zijn waarschijnlijk *custom post types* (eigen soorten inhoud, toegevoegd door een plugin of het thema). Nog uit te zoeken: welke plugin ze aanmaakt en hoeveel items erin zitten. Die inhoud moet later meeverhuizen naar de nieuwe site.
+- **Cookieplugin:** Cookie Compliance (Hu-manity.co, vroeger "Cookie Notice"). De Nederlandse banner toont een kapotte placeholder `[cookies_policy_link]`.
 - **Reacties** staan aan op de homepage (waarschijnlijk niet nodig).
 - **Hosting / beheerderstoegang:** onbekend → zie [06 – Open vragen](06-open-questions.md).
+
+### Geïnstalleerde plugins
+Bron: pluginlijst in het beheerpaneel, 2026-11-28. In totaal **18 plugins**: 15 actief, 3 inactief. Er is ook 1 *drop-in* (een speciaal PHP-bestand in de map `wp-content`, meestal voor caching; niet zichtbaar in de lijst). 16 plugins hebben automatische updates aan, 2 niet.
+
+| Plugin | Versie | Status | Waarvoor | Opmerking |
+|---|---|---|---|---|
+| Advanced Editor Tools | 5.10.1 | actief | Extra knoppen in de editor (Gutenberg en klassiek) | |
+| Akismet Anti-spam | 5.7.2 | **inactief** | Spamfilter voor reacties en formulieren | Niet ingesteld (geen API-sleutel) |
+| BBQ Firewall | 20261106 | actief | Eenvoudige firewall tegen kwaadaardige aanvragen | |
+| Classic Editor | 1.7.0 | actief | Zet de oude WordPress-editor terug | Wijst op een oude manier van werken |
+| Contact Form 7 | 6.1.7 | actief | Contactformulieren | |
+| Cookie Compliance (Hu-manity.co) | 3.1.21 | actief | Cookiebanner en toestemming (GDPR) | Zie kapotte placeholder hierboven |
+| Easy Updates Manager | 9.0.24 | **inactief** | Updates beheren | |
+| Ivory Search | 5.5.20 | actief | Uitgebreide zoekfunctie | |
+| Jetpack | 15.8.1 | actief | Statistieken, CDN voor afbeeldingen, beveiliging | |
+| Polylang | 3.9.2 | actief | Meertaligheid (FR/NL/EN/DE) | Gratis versie |
+| PublishPress Authors Free | 4.18.0 | actief | Meerdere auteurs per bericht | Update naar 4.20.1 geblokkeerd: **PHP-versie te oud** |
+| PublishPress Capabilities Free | 2.53.0 | actief | Gebruikersrollen en rechten beheren | Update naar 2.54.0 geblokkeerd: **PHP-versie te oud** |
+| PublishPress Permissions Free | 4.9.1 | actief | Toegang tot pagina's/berichten per rol beperken | Update naar 5.0.3 geblokkeerd: **PHP-versie te oud** |
+| Query Monitor | 3.18.0 | actief | Ontwikkelaarstool (fouten, trage queries) | Update naar 4.1.2 beschikbaar; auto-updates uit. Hoort normaal niet actief op een live site |
+| Ray Enterprise Translation | 1.7.5 | actief | Automatische vertaling via de cloud | Waarschijnlijk gekoppeld aan Polylang. Nog na te gaan: betalend? |
+| Recent Posts Widget With Thumbnails | 7.2.0 | actief | Lijst met recente berichten in de zijbalk | |
+| UpdraftPlus – Backup/Restore | 1.26.16 | actief | Back-ups | Bestanden én database: **één keer per maand** (2026-11-28). Standaarduitsluitingen (cache, tijdelijke mappen, oude back-ups). **Geen externe opslag**: de back-ups staan alleen op de webserver zelf (2026-11-28). |
+| Yoast SEO | 25.4 | **inactief** | Zoekmachineoptimalisatie | Auto-updates uit |
+
+**Wat valt op:**
+- De **PHP-versie** van de server is te oud voor de nieuwste versies van de drie PublishPress-plugins. PHP is de programmeertaal waarin WordPress draait; een oude versie is een veiligheidsrisico en moet bij de hosting opgetrokken worden.
+- **Bibliotheque** en **Audiotheque** komen uit geen enkele plugin in deze lijst. Er zijn ook geen *must-use plugins* (plugins die niet in de gewone lijst verschijnen; bevestigd in de UpdraftPlus-instellingen, 2026-11-28). Ze worden dus bijna zeker aangemaakt door het thema (Rara) of door eigen code (bv. in `functions.php`). Nog uit te zoeken.
+- **Back-ups** (UpdraftPlus) worden maar **één keer per maand** gemaakt, voor de bestanden én voor de database. Bij een probleem kan tot een maand aan wijzigingen verloren gaan. Bovendien is er **geen externe opslag** ingesteld: de back-ups staan alleen op de webserver. Valt de server uit of wordt de site gehackt, dan zijn de site én de back-ups weg.
+- De drie PublishPress-plugins wijzen erop dat er ooit verschillende gebruikersrollen en afgeschermde inhoud ingesteld zijn. Nog na te gaan welke pagina's afgeschermd zijn (relevant voor de interne informatie voor vrijwilligers).
+- Er is **geen SEO-plugin actief** (Yoast staat uit).
 
 ## Structuur van de site (Frans menu)
 - Actualités (Nieuws)

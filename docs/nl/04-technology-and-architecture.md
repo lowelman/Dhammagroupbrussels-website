@@ -22,11 +22,13 @@ Overwogen alternatieven (voorlopig afgeraden):
 | Agenda | *The Events Calendar* of *Events Manager* | Gestructureerde evenementen (datum, locatie, leraar, taal, prijs), lijst- en maandweergave, filters, ICS-export / "toevoegen aan agenda" (R3–R5) |
 | Inschrijven + betalen | 1) *Events Manager Pro* (boekingen ingebouwd in de agenda) · 2) *WooCommerce* + boekingsuitbreiding · 3) formulierplugin (*Fluent Forms* / *Gravity Forms*) | Te vergelijken op: prijsvarianten, capaciteit per categorie, goedkeuringsflow, wachtlijst |
 | Betaalprovider | **Mollie** (Belgisch: Bancontact, Payconiq, kaarten, overschrijving) – eventueel Stripe | Mollie heeft plugins voor WooCommerce, Gravity Forms, Fluent Forms, … |
-| Meertaligheid | *Polylang* of *WPML* (wat nu geïnstalleerd is) | Plus vertaalhulp met AI / DeepL (bv. DeepL-integratie in WPML, of een aparte plugin) |
-| Interne info voor vrijwilligers | WordPress-gebruikersaccounts met een rol "vrijwilliger" + velden die alleen ingelogde gebruikers zien | R11 |
+| Meertaligheid | *Polylang* (nu al geïnstalleerd, gratis versie) of *WPML* | Plus vertaalhulp met AI / DeepL. Nu is ook *Ray Enterprise Translation* (automatische vertaling via de cloud) geïnstalleerd: na te gaan hoe goed die werkt en wat die kost. |
+| Interne info voor vrijwilligers | WordPress-gebruikersaccounts met een rol "vrijwilliger" + velden die alleen ingelogde gebruikers zien | R11. Op de huidige site zijn *PublishPress Capabilities* (rollen en rechten) en *PublishPress Permissions* (toegang per pagina) al actief; die kunnen hiervoor bruikbaar zijn. Eerst nagaan wat er nu mee ingesteld is. |
 | Nieuwsbrief | Mailchimp behouden, inschrijfformulier toevoegen | R14 |
-| SEO | *Yoast SEO* of *Rank Math* | R15 |
-| Audio / Dhamma-talks | Mediabibliotheek + audiospelerblok of een podcastplugin | R16 |
+| SEO | *Yoast SEO* of *Rank Math* | R15. Yoast SEO is al geïnstalleerd op de huidige site, maar staat uit. |
+| Audio / Dhamma-talks | Mediabibliotheek + audiospelerblok of een podcastplugin | R16. De bestaande inhoud van **Bibliotheque** en **Audiotheque** moet meeverhuizen; eerst uitzoeken waar die inhoudstypes vandaan komen (thema, eigen code of *must-use plugin*), want bij een nieuw thema kunnen ze anders "verdwijnen". |
+| Back-ups | *UpdraftPlus* (nu al actief) | R19. Automatisch schema, kopie buiten de server (bv. Google Drive). |
+| Beveiliging en onderhoud | Recente PHP-versie, automatische updates, een firewall (nu *BBQ Firewall*) | R19. De huidige PHP-versie is te oud voor sommige plugin-updates. |
 
 ## Belangrijke vereisten voor inschrijvingen (uit [03 – Ideeën](03-ideas.md))
 - **Manuele goedkeuring** van inschrijvingen door de inschrijvingscoördinator, zo automatisch mogelijk gemaakt (bv. één klik op "goedkeuren" → de deelnemer krijgt automatisch een betaallink + praktische info). Optie: automatische goedkeuring voor wie al een retraite deed.
@@ -64,6 +66,8 @@ Aandachtspunten:
 - **Back-up** van de huidige site vlak voor de lancering, zodat we kunnen terugkeren als er iets misloopt.
 - **Oude URL's doorverwijzen** (redirects) naar de nieuwe pagina's bij de lancering, om de positie in Google te behouden.
 - Plugins of thema's met een betalende **licentie** zijn soms gebonden aan één domein; nakijken of de licentie ook op de staging/het subdomein werkt.
+- **PHP-versie**: de huidige server draait een te oude PHP-versie. De nieuwe site (nieuw thema, recente plugins) heeft een recente versie nodig. Dit eerst bij de hosting regelen.
+- **Overbodige plugins niet meenemen**: de nieuwe site start met een schone lijst. Van de huidige 18 plugins nemen we alleen mee wat nog nodig is (bv. Classic Editor, Advanced Editor Tools en Query Monitor zijn met een blokthema waarschijnlijk niet meer nodig).
 
 ## Docker voor lokale ontwikkeling
 Voor lokale WordPress-ontwikkeling zijn **twee containers** de beste keuze:
@@ -75,4 +79,4 @@ Waarom twee: de database en de applicatie zijn aparte onderdelen. Je kunt de Wor
 Lowie zet dit zelf op, stap voor stap, wanneer we beginnen te bouwen.
 
 ## Open technische vragen
-Zie [06 – Open vragen](06-open-questions.md): hosting, beheerderstoegang, welke meertaligheidsplugin geïnstalleerd is, het "Tableau de Pascal", de Google Calendar van Thu Huong.
+Zie [06 – Open vragen](06-open-questions.md): hosting, beheerderstoegang, de PHP-versie, de herkomst van Bibliotheque en Audiotheque, de rollen en afgeschermde pagina's van PublishPress, de back-ups, het "Tableau de Pascal", de Google Calendar van Thu Huong.
