@@ -41,6 +41,7 @@ Priority: **Must** (essential) · **Should** (important) · **Could** (nice to h
 | R16 | Easy-to-use resources section (Dhamma talks to listen to / download) | Should |
 | R17 | GDPR-compliant (privacy, cookie banner that works) | Must |
 | R18 | Content can be maintained by non-technical volunteers | Must |
+| R19 | Secure and maintained: recent PHP version, WordPress and plugins up to date, automatic backups that are also stored outside the server, no developer tools active on the live site (see the plugin list in [01 – Current situation](01-current-situation.md)) | Must |
 
 ## Out of scope (for now)
 - Printed communication (posters, flyers) – except a QR code pointing to the site.

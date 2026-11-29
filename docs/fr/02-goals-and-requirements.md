@@ -41,6 +41,7 @@ Priorité : **Must** (essentiel) · **Should** (important) · **Could** (souhait
 | R16 | Section ressources facile à utiliser (Dhamma talks à écouter / télécharger) | Should |
 | R17 | Conforme au RGPD (vie privée, bannière de cookies qui fonctionne) | Must |
 | R18 | Le contenu peut être géré par des bénévoles non techniques | Must |
+| R19 | Sûr et entretenu : version récente de PHP, WordPress et plugins à jour, sauvegardes automatiques conservées aussi en dehors du serveur, aucun outil de développeur actif sur le site en production (voir la liste des plugins dans [01 – Situation actuelle](01-current-situation.md)) | Must |
 
 ## Hors périmètre (pour l'instant)
 - Communication imprimée (affiches, flyers) – sauf un QR code qui renvoie au site.

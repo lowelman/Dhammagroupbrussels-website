@@ -67,6 +67,13 @@ Mots-clés à intégrer plus tard sur le site (dans les titres, les textes et le
 
 ## Nouvelles idées
 <!-- Ajoutez ici de nouvelles idées : - **Idée** – explication. *(nom, date)* -->
+- **Améliorations rapides du site actuel**, avant que le nouveau site soit prêt (constatations tirées de la liste des plugins, voir [01 – Situation actuelle](01-current-situation.md)). *(liste des plugins, 2026-11-28)*
+  - **Très urgent :** faire mettre à niveau la **version de PHP** chez l'hébergeur (sécurité ; trois plugins PublishPress ne peuvent pas être mis à jour actuellement). **Important :** juste avant la mise à jour, faire d'abord une nouvelle sauvegarde (fichiers et base de données) et la télécharger. Demander d'abord l'autorisation à Matthias (voir le point « À faire » dans [01 – Situation actuelle](01-current-situation.md)).
+  - Désactiver **Query Monitor** : un outil de développeur qui n'a pas besoin d'être actif sur le site en production.
+  - Activer **Yoast SEO** et remplir les réglages de base (titres, descriptions, sitemap) : le plugin est déjà installé mais désactivé. Peut aider le référencement sur Google (voir 5. Référencement).
+  - Réparer l'espace réservé cassé `[cookies_policy_link]` dans la bannière de cookies néerlandaise.
+  - Lancer plus souvent les sauvegardes d'**UpdraftPlus** : actuellement, cela ne se fait qu'une fois par mois. P. ex. la base de données chaque semaine et les fichiers chaque mois.
+  - **Relier un stockage externe à UpdraftPlus** : actuellement, les sauvegardes se trouvent uniquement sur le serveur web. Gratuit à relier : Google Drive ou Dropbox, de préférence avec un compte de l'asbl (pas d'un bénévole individuel). Convenir d'abord de qui a accès à ce compte. C'est l'amélioration rapide la plus importante : sans copie externe, il n'y a plus de sauvegarde en cas de panne ou de piratage.
 
 ---
 *Non repris de [A] (sans lien avec le site) : bouche à oreille et information des bénévoles (A-1), tâches des responsables des inscriptions (A-2), modèles de flyers et d'affiches, calendrier sous forme d'affiche (A-3, A-4, A-5), coopération avec les contacts à l'étranger (A-11), contacts avec les communautés bouddhistes de Belgique (A-13).*

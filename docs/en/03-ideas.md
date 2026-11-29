@@ -67,6 +67,13 @@ Keywords to be worked into the website later (in titles, texts and SEO settings)
 
 ## New ideas
 <!-- Add new ideas here: - **Idea** – explanation. *(name, date)* -->
+- **Quick improvements to the current site**, before the new site is ready (findings from the plugin list, see [01 – Current situation](01-current-situation.md)). *(plugin list, 2026-11-28)*
+  - **Very urgent:** have the **PHP version** upgraded at the hosting provider (security; three PublishPress plugins cannot update now). **Important:** just before the update, first make a fresh backup (files and database) and download it. First ask Matthias for permission (see the to-do in [01 – Current situation](01-current-situation.md)).
+  - Deactivate **Query Monitor**: a developer tool that does not need to be active on the live site.
+  - Activate **Yoast SEO** and fill in the basic settings (titles, descriptions, sitemap): the plugin is already installed but switched off. Can help the Google ranking (see 5. Findability).
+  - Fix the broken placeholder `[cookies_policy_link]` in the Dutch cookie banner.
+  - Run the **UpdraftPlus** backups more often: now this happens only once a month. E.g. the database weekly and the files monthly.
+  - **Connect remote storage to UpdraftPlus**: now the backups are stored only on the web server. Free to connect: Google Drive or Dropbox, preferably with an account of the asbl (not of an individual volunteer). First agree who gets access to that account. This is the most important quick improvement: without a remote copy, there is no backup left after a crash or hack.
 
 ---
 *Not included from [A] (not website-related): word of mouth and informing volunteers (A-1), tasks of the registration coordinators (A-2), templates for flyers and posters, calendar poster (A-3, A-4, A-5), cooperation with contacts abroad (A-11), outreach to Buddhist communities in Belgium (A-13).*

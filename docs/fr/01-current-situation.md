@@ -3,12 +3,54 @@
 > Analyse de https://dhammagroupbrussels.be/ au 2026-11-20. Ajoutez vos constatations ci-dessous, avec la source et la date.
 
 ## Technologie
-- **CMS :** WordPress.
+- **CMS :** WordPress, version **6.8.13** (tableau de bord, 2026-11-22).
+- **Maintenance :** **11 mises à jour** sont en attente dans le tableau de bord (2026-11-22). Le site n'est donc probablement pas mis à jour régulièrement. Quelles mises à jour : encore à examiner.
 - **Thème :** le thème « Rara » (mentionné dans le pied de page). Look daté, mauvaise expérience sur mobile.
-- **Langues :** français, néerlandais, anglais, allemand (sélecteur de langue). Probablement géré par un plugin multilingue (WPML ou Polylang – à confirmer). Le site néerlandais a une autre structure de menu et d'autres URL que le site français.
-- **Autres plugins (déduits) :** Jetpack (CDN pour les images), un plugin de cookies (la bannière néerlandaise affiche un espace réservé cassé `[cookies_policy_link]`).
+- **Langues :** français, néerlandais, anglais, allemand (sélecteur de langue). Géré par la version gratuite de **Polylang** (confirmé dans le tableau de bord, 2026-11-28 ; voir « Plugins installés » ci-dessous). Le site néerlandais a une autre structure de menu et d'autres URL que le site français.
+- **Jetpack :** confirmé dans le tableau de bord (2026-11-22). Fournit notamment le CDN pour les images et les statistiques de visite (« Stats »). Ces statistiques peuvent montrer quelles pages sont les plus visitées.
+- **Types de contenu propres :** le tableau de bord contient les éléments de menu **Bibliotheque** et **Audiotheque** (2026-11-22). Ce sont probablement des *custom post types* (types de contenu personnalisés, ajoutés par un plugin ou par le thème). Encore à découvrir : quel plugin les crée et combien d'éléments ils contiennent. Ce contenu devra plus tard être migré vers le nouveau site.
+- **Plugin de cookies :** Cookie Compliance (Hu-manity.co, anciennement « Cookie Notice »). La bannière néerlandaise affiche un espace réservé cassé `[cookies_policy_link]`.
 - **Les commentaires** sont activés sur la page d'accueil (probablement inutile).
-- **Hébergement / accès administrateur :** inconnu → voir [06 – Questions ouvertes](06-open-questions.md).
+- **Hébergement :** formule d'hébergement propre chez **Hetzner** (hébergeur allemand), pas WordPress.com. Source : *Outils → Santé du site → Infos* dans le tableau de bord. Le chemin du dossier WordPress (`/usr/www/users/…`) est typique de l'hébergement web Hetzner, et un outil de détection d'hébergeur en ligne a confirmé Hetzner (2026-11-29).
+  - **Serveur :** Linux (x86_64), serveur web **Apache** (2026-11-29).
+  - **Panneau de gestion de l'hébergement :** **konsoleH** (`konsoleh.hetzner.com`). Lowie a les identifiants (2026-11-29). Encore à examiner : formule, durée et prix, sous-domaines, bases de données, sauvegardes de Hetzner, version de PHP, espace disque.
+  - **Nom de domaine :** encore à vérifier s'il est aussi enregistré chez Hetzner (à rechercher via whois.dnsbelgium.be).
+  - Voir aussi la question ouverte 5 dans [06 – Questions ouvertes](06-open-questions.md).
+
+### Plugins installés
+Source : liste des plugins dans le tableau de bord, 2026-11-28. Au total **18 plugins** : 15 actifs, 3 inactifs. Il y a aussi 1 *drop-in* (un fichier PHP spécial dans le dossier `wp-content`, généralement pour la mise en cache ; non visible dans la liste). 16 plugins ont les mises à jour automatiques activées, 2 non.
+
+| Plugin | Version | Statut | À quoi sert-il | Remarque |
+|---|---|---|---|---|
+| Advanced Editor Tools | 5.10.1 | actif | Boutons supplémentaires dans l'éditeur (Gutenberg et classique) | |
+| Akismet Anti-spam | 5.7.2 | **inactif** | Filtre anti-spam pour les commentaires et les formulaires | Non configuré (pas de clé API) |
+| BBQ Firewall | 20261106 | actif | Pare-feu simple contre les requêtes malveillantes | |
+| Classic Editor | 1.7.0 | actif | Rétablit l'ancien éditeur WordPress | Indique une ancienne façon de travailler |
+| Contact Form 7 | 6.1.7 | actif | Formulaires de contact | |
+| Cookie Compliance (Hu-manity.co) | 3.1.21 | actif | Bannière de cookies et consentement (RGPD) | Voir l'espace réservé cassé ci-dessus |
+| Easy Updates Manager | 9.0.24 | **inactif** | Gérer les mises à jour | |
+| Ivory Search | 5.5.20 | actif | Fonction de recherche avancée | |
+| Jetpack | 15.8.1 | actif | Statistiques, CDN pour les images, sécurité | |
+| Polylang | 3.9.2 | actif | Multilinguisme (FR/NL/EN/DE) | Version gratuite |
+| PublishPress Authors Free | 4.18.0 | actif | Plusieurs auteurs par article | Mise à jour vers 4.20.1 bloquée : **version de PHP trop ancienne** |
+| PublishPress Capabilities Free | 2.53.0 | actif | Gérer les rôles et les droits des utilisateurs | Mise à jour vers 2.54.0 bloquée : **version de PHP trop ancienne** |
+| PublishPress Permissions Free | 4.9.1 | actif | Restreindre l'accès aux pages/articles par rôle | Mise à jour vers 5.0.3 bloquée : **version de PHP trop ancienne** |
+| Query Monitor | 3.18.0 | actif | Outil de développeur (erreurs, requêtes lentes) | Mise à jour vers 4.1.2 disponible ; mises à jour automatiques désactivées. Ne devrait normalement pas être actif sur un site en production |
+| Ray Enterprise Translation | 1.7.5 | actif | Traduction automatique via le cloud | Probablement lié à Polylang. Encore à vérifier : payant ? |
+| Recent Posts Widget With Thumbnails | 7.2.0 | actif | Liste des articles récents dans la barre latérale | |
+| UpdraftPlus – Backup/Restore | 1.26.16 | actif | Sauvegardes | Fichiers et base de données : **une fois par mois** (2026-11-28). Exclusions par défaut (cache, dossiers temporaires, anciennes sauvegardes). **Pas de stockage externe** : les sauvegardes se trouvent uniquement sur le serveur web lui-même (2026-11-28). |
+| Yoast SEO | 25.4 | **inactif** | Optimisation pour les moteurs de recherche | Mises à jour automatiques désactivées |
+
+**Ce qui frappe :**
+- La **version de PHP** du serveur est trop ancienne pour les dernières versions des trois plugins PublishPress. PHP est le langage de programmation dans lequel WordPress tourne ; une ancienne version est un risque de sécurité et doit être mise à niveau chez l'hébergeur. **C'est urgent.**
+
+> **Important – mise à jour de PHP :** la mise à jour de PHP est **très urgente** (sécurité). Des sauvegardes sont déjà faites, mais **juste avant la mise à jour de PHP, faites d'abord une nouvelle sauvegarde** (fichiers et base de données) dans UpdraftPlus, et téléchargez-la sur votre propre ordinateur (les sauvegardes se trouvent actuellement uniquement sur le serveur web). Ainsi, nous pourrons revenir en arrière si un plugin ou le thème ne fonctionne pas avec la nouvelle version de PHP. *(2026-11-29)*
+>
+> **À faire :** contacter Matthias pour lui demander s'il est d'accord de mettre PHP à jour. *(2026-11-29)*
+- **Bibliotheque** et **Audiotheque** ne proviennent d'aucun plugin de cette liste. Il n'y a pas non plus de *must-use plugins* (plugins qui n'apparaissent pas dans la liste normale ; confirmé dans les réglages d'UpdraftPlus, 2026-11-28). Ils sont donc presque certainement créés par le thème (Rara) ou par du code propre (p. ex. dans `functions.php`). Encore à découvrir.
+- Les **sauvegardes** (UpdraftPlus) ne sont faites qu'**une fois par mois**, pour les fichiers comme pour la base de données. En cas de problème, jusqu'à un mois de modifications peut être perdu. De plus, **aucun stockage externe** n'est configuré : les sauvegardes se trouvent uniquement sur le serveur web. Si le serveur tombe en panne ou si le site est piraté, le site et les sauvegardes sont perdus.
+- Les trois plugins PublishPress indiquent que différents rôles d'utilisateurs et du contenu protégé ont été configurés à un moment donné. Encore à vérifier quelles pages sont protégées (utile pour les informations internes destinées aux bénévoles).
+- Il n'y a **aucun plugin SEO actif** (Yoast est désactivé).
 
 ## Structure du site (menu français)
 - Actualités

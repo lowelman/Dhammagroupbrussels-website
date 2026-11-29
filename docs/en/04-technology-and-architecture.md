@@ -22,11 +22,13 @@ Alternatives considered (not recommended for now):
 | Agenda | *The Events Calendar* or *Events Manager* | Structured events (date, location, teacher, language, price), list/month views, filters, ICS export / "add to calendar" (R3–R5) |
 | Registration + payment | 1) *Events Manager Pro* (bookings built into the agenda) · 2) *WooCommerce* + bookings extension · 3) form plugin (*Fluent Forms* / *Gravity Forms*) | To compare on: price variants, capacity per category, approval flow, waiting list |
 | Payment provider | **Mollie** (Belgian: Bancontact, Payconiq, cards, bank transfer) – alternatively Stripe | Mollie has plugins for WooCommerce, Gravity Forms, Fluent Forms, … |
-| Multilingual | *Polylang* or *WPML* (whichever is installed now) | Plus AI / DeepL translation help (e.g. DeepL integration in WPML, or a separate plugin) |
-| Internal volunteer info | WordPress user accounts with a "volunteer" role + fields only shown to logged-in users | R11 |
+| Multilingual | *Polylang* (already installed, free version) or *WPML* | Plus AI / DeepL translation help. *Ray Enterprise Translation* (automatic translation via the cloud) is also installed now: to check how well it works and what it costs. |
+| Internal volunteer info | WordPress user accounts with a "volunteer" role + fields only shown to logged-in users | R11. On the current site, *PublishPress Capabilities* (roles and permissions) and *PublishPress Permissions* (access per page) are already active; they may be usable for this. First check what is currently configured with them. |
 | Newsletter | Keep Mailchimp, add a sign-up form | R14 |
-| SEO | *Yoast SEO* or *Rank Math* | R15 |
-| Audio / Dhamma talks | Media library + audio player block or a podcast plugin | R16 |
+| SEO | *Yoast SEO* or *Rank Math* | R15. Yoast SEO is already installed on the current site, but switched off. |
+| Audio / Dhamma talks | Media library + audio player block or a podcast plugin | R16. The existing content of **Bibliotheque** and **Audiotheque** must be moved along; first find out where these content types come from (theme, custom code or *must-use plugin*), because with a new theme they could otherwise "disappear". |
+| Backups | *UpdraftPlus* (already active) | R19. Automatic schedule, copy outside the server (e.g. Google Drive). |
+| Security and maintenance | Recent PHP version, automatic updates, a firewall (now *BBQ Firewall*) | R19. The current PHP version is too old for some plugin updates. |
 
 ## Key requirements for registration (from [03 – Ideas](03-ideas.md))
 - **Manual approval** of registrations by the registration coordinator, made as automatic as possible (e.g. one click "approve" → participant automatically gets a payment link + practical info). Option: automatic approval for people who have already done a retreat.
@@ -49,6 +51,8 @@ These requirements are the most complex part of the project. The choice of regis
 
 Possible approaches (which one is possible depends on the type of hosting → see open question 5 in [06 – Open questions](06-open-questions.md)):
 
+> **Current hosting (2026-11-29):** own hosting package at **Hetzner** (managed via konsoleH). Hetzner web hosting probably has **no one-click staging function**, so approach 2 (subdomain) is then the most obvious choice, possibly combined with approach 3. Still to check in konsoleH.
+
 | Approach | How | Remarks |
 |---|---|---|
 | **1. Staging site from the hosting provider** (preferred) | Many hosting providers (and WordPress.com from the Business plan up) create a copy of the site on a separate test address with one click. We build the new site there. At launch, the staging site is "pushed" to the live site with one click. | Simplest; database and files are transferred in one go. |
@@ -64,6 +68,8 @@ Points of attention:
 - **Back up** the current site just before launch, so we can go back if something goes wrong.
 - **Redirect old URLs** to the new pages at launch, to keep the Google ranking.
 - Plugins or themes with a paid **licence** are sometimes tied to one domain; check whether the licence also works on the staging site/subdomain.
+- **PHP version**: the current server runs a PHP version that is too old. The new site (new theme, recent plugins) needs a recent version. Arrange this with the hosting provider first. **Very urgent**, also for the security of the current site; make a fresh backup just before the update (see [01 – Current situation](01-current-situation.md)).
+- **Do not carry over unnecessary plugins**: the new site starts with a clean list. Of the current 18 plugins, we only take along what is still needed (e.g. Classic Editor, Advanced Editor Tools and Query Monitor are probably no longer needed with a block theme).
 
 ## Docker for local development
 For local WordPress development, **two containers** are the best choice:
@@ -75,4 +81,4 @@ Why two: the database and the application are separate concerns. You can update 
 Lowie will set this up manually, step by step, when we start building.
 
 ## Open technical questions
-See [06 – Open questions](06-open-questions.md): hosting, admin access, which multilingual plugin is installed, the "Tableau de Pascal", the Google Calendar of Thu Huong.
+See [06 – Open questions](06-open-questions.md): hosting, admin access, the PHP version, the origin of Bibliotheque and Audiotheque, the roles and restricted pages of PublishPress, the backups, the "Tableau de Pascal", the Google Calendar of Thu Huong.

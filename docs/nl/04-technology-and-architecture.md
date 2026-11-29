@@ -51,6 +51,8 @@ Deze vereisten zijn het meest complexe deel van het project. De keuze van de ins
 
 Mogelijke manieren (welke kan, hangt af van het soort hosting → zie open vraag 5 in [06 – Open vragen](06-open-questions.md)):
 
+> **Huidige hosting (2026-11-29):** eigen hostingpakket bij **Hetzner** (beheer via konsoleH). Hetzner-webhosting heeft waarschijnlijk **geen stagingfunctie met één klik**, dus manier 2 (subdomein) is dan de meest voor de hand liggende keuze, eventueel gecombineerd met manier 3. Nog na te kijken in konsoleH.
+
 | Manier | Hoe | Opmerkingen |
 |---|---|---|
 | **1. Stagingsite van de hostingprovider** (voorkeur) | Veel hostingproviders (en WordPress.com vanaf het Business-abonnement) maken met één klik een kopie van de site op een apart testadres. Daar bouwen we de nieuwe site. Bij de lancering wordt de staging met één klik naar de live site "gepusht". | Eenvoudigst; database en bestanden worden in één keer overgezet. |
@@ -66,7 +68,7 @@ Aandachtspunten:
 - **Back-up** van de huidige site vlak voor de lancering, zodat we kunnen terugkeren als er iets misloopt.
 - **Oude URL's doorverwijzen** (redirects) naar de nieuwe pagina's bij de lancering, om de positie in Google te behouden.
 - Plugins of thema's met een betalende **licentie** zijn soms gebonden aan één domein; nakijken of de licentie ook op de staging/het subdomein werkt.
-- **PHP-versie**: de huidige server draait een te oude PHP-versie. De nieuwe site (nieuw thema, recente plugins) heeft een recente versie nodig. Dit eerst bij de hosting regelen.
+- **PHP-versie**: de huidige server draait een te oude PHP-versie. De nieuwe site (nieuw thema, recente plugins) heeft een recente versie nodig. Dit eerst bij de hosting regelen. **Heel dringend**, ook voor de veiligheid van de huidige site; net vóór de update een verse back-up maken (zie [01 – Huidige situatie](01-current-situation.md)).
 - **Overbodige plugins niet meenemen**: de nieuwe site start met een schone lijst. Van de huidige 18 plugins nemen we alleen mee wat nog nodig is (bv. Classic Editor, Advanced Editor Tools en Query Monitor zijn met een blokthema waarschijnlijk niet meer nodig).
 
 ## Docker voor lokale ontwikkeling

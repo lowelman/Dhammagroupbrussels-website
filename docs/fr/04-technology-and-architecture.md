@@ -22,11 +22,13 @@ Alternatives envisagées (déconseillées pour l'instant) :
 | Agenda | *The Events Calendar* ou *Events Manager* | Événements structurés (date, lieu, enseignant, langue, prix), vues liste et mois, filtres, export ICS / « ajouter à l'agenda » (R3–R5) |
 | Inscription + paiement | 1) *Events Manager Pro* (réservations intégrées à l'agenda) · 2) *WooCommerce* + extension de réservation · 3) plugin de formulaires (*Fluent Forms* / *Gravity Forms*) | À comparer sur : variantes de prix, capacité par catégorie, processus d'approbation, liste d'attente |
 | Prestataire de paiement | **Mollie** (belge : Bancontact, Payconiq, cartes, virement) – éventuellement Stripe | Mollie a des plugins pour WooCommerce, Gravity Forms, Fluent Forms, … |
-| Multilinguisme | *Polylang* ou *WPML* (celui qui est installé actuellement) | Plus une aide à la traduction par IA / DeepL (p. ex. intégration DeepL dans WPML, ou un plugin séparé) |
-| Informations internes pour les bénévoles | Comptes utilisateurs WordPress avec un rôle « bénévole » + champs visibles uniquement pour les utilisateurs connectés | R11 |
+| Multilinguisme | *Polylang* (déjà installé, version gratuite) ou *WPML* | Plus une aide à la traduction par IA / DeepL. *Ray Enterprise Translation* (traduction automatique via le cloud) est aussi installé actuellement : à vérifier s'il fonctionne bien et ce qu'il coûte. |
+| Informations internes pour les bénévoles | Comptes utilisateurs WordPress avec un rôle « bénévole » + champs visibles uniquement pour les utilisateurs connectés | R11. Sur le site actuel, *PublishPress Capabilities* (rôles et droits) et *PublishPress Permissions* (accès par page) sont déjà actifs ; ils peuvent être utiles pour cela. Vérifier d'abord ce qui est configuré actuellement avec ces plugins. |
 | Newsletter | Garder Mailchimp, ajouter un formulaire d'inscription | R14 |
-| SEO | *Yoast SEO* ou *Rank Math* | R15 |
-| Audio / Dhamma talks | Médiathèque + bloc lecteur audio ou un plugin de podcast | R16 |
+| SEO | *Yoast SEO* ou *Rank Math* | R15. Yoast SEO est déjà installé sur le site actuel, mais désactivé. |
+| Audio / Dhamma talks | Médiathèque + bloc lecteur audio ou un plugin de podcast | R16. Le contenu existant de **Bibliotheque** et **Audiotheque** doit être migré ; découvrir d'abord d'où viennent ces types de contenu (thème, code propre ou *must-use plugin*), car sinon ils pourraient « disparaître » avec un nouveau thème. |
+| Sauvegardes | *UpdraftPlus* (déjà actif) | R19. Planification automatique, copie en dehors du serveur (p. ex. Google Drive). |
+| Sécurité et maintenance | Version récente de PHP, mises à jour automatiques, un pare-feu (actuellement *BBQ Firewall*) | R19. La version actuelle de PHP est trop ancienne pour certaines mises à jour de plugins. |
 
 ## Exigences clés pour les inscriptions (tirées de [03 – Idées](03-ideas.md))
 - **Approbation manuelle** des inscriptions par le responsable des inscriptions, rendue aussi automatique que possible (p. ex. un clic sur « approuver » → le participant reçoit automatiquement un lien de paiement + les infos pratiques). Option : approbation automatique pour ceux qui ont déjà fait une retraite.
@@ -49,6 +51,8 @@ Ces exigences sont la partie la plus complexe du projet. Le choix du plugin d'in
 
 Méthodes possibles (laquelle est possible dépend du type d'hébergement → voir la question ouverte 5 dans [06 – Questions ouvertes](06-open-questions.md)) :
 
+> **Hébergement actuel (2026-11-29) :** formule d'hébergement propre chez **Hetzner** (gestion via konsoleH). L'hébergement web Hetzner n'a probablement **pas de fonction de staging en un clic** ; la méthode 2 (sous-domaine) est alors le choix le plus évident, éventuellement combinée avec la méthode 3. Encore à vérifier dans konsoleH.
+
 | Méthode | Comment | Remarques |
 |---|---|---|
 | **1. Site de staging de l'hébergeur** (préférence) | Beaucoup d'hébergeurs (et WordPress.com à partir de l'abonnement Business) créent en un clic une copie du site sur une adresse de test séparée. Nous y construisons le nouveau site. Au lancement, le staging est « poussé » vers le site en ligne en un clic. | Le plus simple ; la base de données et les fichiers sont transférés en une fois. |
@@ -64,6 +68,8 @@ Points d'attention :
 - **Sauvegarde** du site actuel juste avant le lancement, pour pouvoir revenir en arrière si quelque chose se passe mal.
 - **Rediriger les anciennes URL** (redirections) vers les nouvelles pages au lancement, pour conserver le référencement sur Google.
 - Les plugins ou thèmes avec une **licence** payante sont parfois liés à un seul domaine ; vérifier si la licence fonctionne aussi sur le staging/le sous-domaine.
+- **Version de PHP** : le serveur actuel tourne avec une version de PHP trop ancienne. Le nouveau site (nouveau thème, plugins récents) a besoin d'une version récente. Régler cela d'abord avec l'hébergeur. **Très urgent**, aussi pour la sécurité du site actuel ; faire une nouvelle sauvegarde juste avant la mise à jour (voir [01 – Situation actuelle](01-current-situation.md)).
+- **Ne pas reprendre les plugins inutiles** : le nouveau site démarre avec une liste propre. Des 18 plugins actuels, nous ne reprenons que ce qui est encore nécessaire (p. ex. Classic Editor, Advanced Editor Tools et Query Monitor ne sont probablement plus nécessaires avec un thème de blocs).
 
 ## Docker pour le développement local
 Pour le développement WordPress en local, **deux conteneurs** sont le meilleur choix :
@@ -75,4 +81,4 @@ Pourquoi deux : la base de données et l'application sont des éléments distinc
 Lowie mettra cela en place lui-même, étape par étape, quand nous commencerons à construire.
 
 ## Questions techniques ouvertes
-Voir [06 – Questions ouvertes](06-open-questions.md) : hébergement, accès administrateur, quel plugin multilingue est installé, le « Tableau de Pascal », le Google Calendar de Thu Huong.
+Voir [06 – Questions ouvertes](06-open-questions.md) : hébergement, accès administrateur, la version de PHP, l'origine de Bibliotheque et Audiotheque, les rôles et les pages protégées de PublishPress, les sauvegardes, le « Tableau de Pascal », le Google Calendar de Thu Huong.

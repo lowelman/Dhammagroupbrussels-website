@@ -11,7 +11,11 @@
 - **Eigen inhoudstypes:** het beheerpaneel heeft de menu-items **Bibliotheque** en **Audiotheque** (2026-11-22). Dat zijn waarschijnlijk *custom post types* (eigen soorten inhoud, toegevoegd door een plugin of het thema). Nog uit te zoeken: welke plugin ze aanmaakt en hoeveel items erin zitten. Die inhoud moet later meeverhuizen naar de nieuwe site.
 - **Cookieplugin:** Cookie Compliance (Hu-manity.co, vroeger "Cookie Notice"). De Nederlandse banner toont een kapotte placeholder `[cookies_policy_link]`.
 - **Reacties** staan aan op de homepage (waarschijnlijk niet nodig).
-- **Hosting / beheerderstoegang:** onbekend → zie [06 – Open vragen](06-open-questions.md).
+- **Hosting:** eigen hostingpakket bij **Hetzner** (Duits hostingbedrijf), geen WordPress.com. Bron: *Tools → Site Health → Info* in het beheerpaneel. Het mappenpad van WordPress (`/usr/www/users/…`) is typisch voor Hetzner-webhosting, en een online hostingchecker bevestigde Hetzner (2026-11-29).
+  - **Server:** Linux (x86_64), webserver **Apache** (2026-11-29).
+  - **Beheerpaneel van de hosting:** **konsoleH** (`konsoleh.hetzner.com`). Lowie heeft de login (2026-11-29). Nog te bekijken: pakket, looptijd en prijs, subdomeinen, databases, back-ups van Hetzner, PHP-versie, schijfruimte.
+  - **Domeinnaam:** nog na te gaan of die ook bij Hetzner geregistreerd is (opzoeken via whois.dnsbelgium.be).
+  - Zie ook open vraag 5 in [06 – Open vragen](06-open-questions.md).
 
 ### Geïnstalleerde plugins
 Bron: pluginlijst in het beheerpaneel, 2026-11-28. In totaal **18 plugins**: 15 actief, 3 inactief. Er is ook 1 *drop-in* (een speciaal PHP-bestand in de map `wp-content`, meestal voor caching; niet zichtbaar in de lijst). 16 plugins hebben automatische updates aan, 2 niet.
@@ -38,7 +42,11 @@ Bron: pluginlijst in het beheerpaneel, 2026-11-28. In totaal **18 plugins**: 15 
 | Yoast SEO | 25.4 | **inactief** | Zoekmachineoptimalisatie | Auto-updates uit |
 
 **Wat valt op:**
-- De **PHP-versie** van de server is te oud voor de nieuwste versies van de drie PublishPress-plugins. PHP is de programmeertaal waarin WordPress draait; een oude versie is een veiligheidsrisico en moet bij de hosting opgetrokken worden.
+- De **PHP-versie** van de server is te oud voor de nieuwste versies van de drie PublishPress-plugins. PHP is de programmeertaal waarin WordPress draait; een oude versie is een veiligheidsrisico en moet bij de hosting opgetrokken worden. **Dit is dringend.**
+
+> **Belangrijk – PHP-update:** de update van PHP is **heel dringend** (veiligheid). Er worden al back-ups gemaakt, maar maak **net vóór de PHP-update eerst een verse back-up** (bestanden én database) in UpdraftPlus, en download die naar een eigen computer (de back-ups staan nu alleen op de webserver). Zo kunnen we terug als een plugin of het thema niet werkt met de nieuwe PHP-versie. *(2026-11-29)*
+>
+> **To do:** contact opnemen met Matthias om te vragen of het ok is om PHP te updaten. *(2026-11-29)*
 - **Bibliotheque** en **Audiotheque** komen uit geen enkele plugin in deze lijst. Er zijn ook geen *must-use plugins* (plugins die niet in de gewone lijst verschijnen; bevestigd in de UpdraftPlus-instellingen, 2026-11-28). Ze worden dus bijna zeker aangemaakt door het thema (Rara) of door eigen code (bv. in `functions.php`). Nog uit te zoeken.
 - **Back-ups** (UpdraftPlus) worden maar **één keer per maand** gemaakt, voor de bestanden én voor de database. Bij een probleem kan tot een maand aan wijzigingen verloren gaan. Bovendien is er **geen externe opslag** ingesteld: de back-ups staan alleen op de webserver. Valt de server uit of wordt de site gehackt, dan zijn de site én de back-ups weg.
 - De drie PublishPress-plugins wijzen erop dat er ooit verschillende gebruikersrollen en afgeschermde inhoud ingesteld zijn. Nog na te gaan welke pagina's afgeschermd zijn (relevant voor de interne informatie voor vrijwilligers).

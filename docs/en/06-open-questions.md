@@ -10,8 +10,9 @@
 
 ## Current website
 5. Where is the site hosted, and who has the login (hosting, domain name, WordPress admin)? Is it WordPress.com or a separate hosting plan (which provider and which plan)? Does it offer a **staging feature**, or can we create a **subdomain** with a second WordPress installation? (needed to build the new site while the current one keeps running, see [04 – Technology and architecture](04-technology-and-architecture.md))
-6. Which multilingual plugin is used (WPML or Polylang)? Is it a paid licence?
-7. Are there statistics (Google Analytics, Jetpack stats) on visits?
+   *(Partly answered, 2026-11-29: own hosting package at **Hetzner**, managed via konsoleH; Lowie has the login. See [01 – Current situation](01-current-situation.md). Still to check: which package and which term/price, whether a subdomain with a second WordPress installation is possible (Hetzner web hosting probably has no one-click staging function), where the domain name is registered, and who else has logins.)*
+6. Which multilingual plugin is used (WPML or Polylang)? Is it a paid licence? *(Answered, 2026-11-28: Polylang, free version, see the plugin list in [01 – Current situation](01-current-situation.md). Still to check: whether the plugin "Ray Enterprise Translation" (automatic translation) is paid.)*
+7. Are there statistics (Google Analytics, Jetpack stats) on visits? *(Partly answered, 2026-11-22: Jetpack Stats is active in the admin dashboard. Still to check: whether there is also Google Analytics, and which pages are visited most.)*
 8. Does the site have to stay in 4 languages (FR, NL, EN, DE), or is German no longer needed?
 
 ## Registration and payment
@@ -24,6 +25,7 @@
 
 ## Agenda and communication
 15. Thu Huong's Google Calendar: what will it contain, and can it be linked to the website agenda (or should the website become the source)?
+    - Proposal: the website becomes the source, see D8 in [05 – Decisions](05-decisions.md). Still to check with Thu Huong: what is in her Google Calendar today, and is it still needed alongside the website's feed?
 16. Can we see the existing Mailchimp mailings?
 17. Is there a Facebook page/group or other social media accounts? Who manages them?
 18. Which internal information per event should be visible only to volunteers?
@@ -34,3 +36,16 @@
 
 ## Way of working
 21. How do the technical team members collect input (ideas, remarks, corrections) from non-technical people, so that it reaches the document maintainer as a GitHub Issue? (see D7 in [05 – Decisions](05-decisions.md))
+
+## Current website – from the plugin list (2026-11-28)
+See the plugin list in [01 – Current situation](01-current-situation.md).
+
+22. Which **PHP version** does the server run now, and can the hosting provider upgrade it? Who can request that? **Very urgent.**
+    - **To do:** contact Matthias to ask whether it is OK to update PHP. *(2026-11-29)*
+    - **Important:** just before the update, make a fresh backup (files and database) and download it.
+23. Where do the content types **Bibliotheque** and **Audiotheque** come from (theme, custom code in `functions.php`, or a *must-use plugin*)? How many items do they contain? *(Partly answered, 2026-11-28: there are no must-use plugins, so the theme or custom code. Still to check which of the two, and how many items.)*
+24. What are the three **PublishPress** plugins used for? Which user roles exist, and which pages are restricted?
+25. Does **UpdraftPlus** really make regular backups? How often, and where are they stored (only on the server, or also remotely)? *(Answered, 2026-11-28: files and database once a month, only on the web server; no remote storage is configured. Still to decide: which remote storage we connect (e.g. Google Drive or Dropbox of the asbl), who gets access to that account, and how often a backup is made.)*
+26. Is **Ray Enterprise Translation** (automatic translation) paid, and is it still used?
+27. Why is **Query Monitor** (developer tool) switched on, and may it be deactivated? Why is **Yoast SEO** switched off?
+28. What is the **drop-in** mentioned in the plugin list (usually a caching file)?

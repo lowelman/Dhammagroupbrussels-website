@@ -10,6 +10,7 @@
 
 ## Huidige website
 5. Waar wordt de site gehost, en wie heeft de logins (hosting, domeinnaam, WordPress-beheer)? Is het WordPress.com of een eigen hostingpakket (welke provider en welk abonnement)? Biedt het een **stagingfunctie** of kunnen we een **subdomein** met een tweede WordPress-installatie aanmaken? (nodig om de nieuwe site te bouwen terwijl de huidige blijft draaien, zie [04 – Technologie en architectuur](04-technology-and-architecture.md))
+   *(Gedeeltelijk beantwoord, 2026-11-29: eigen hostingpakket bij **Hetzner**, beheerd via konsoleH; Lowie heeft de login. Zie [01 – Huidige situatie](01-current-situation.md). Nog na te gaan: welk pakket en welke looptijd/prijs, of er een subdomein met een tweede WordPress-installatie kan (Hetzner-webhosting heeft waarschijnlijk geen stagingfunctie met één klik), waar de domeinnaam geregistreerd is, en wie er nog logins heeft.)*
 6. Welke meertaligheidsplugin wordt gebruikt (WPML of Polylang)? Is het een betalende licentie? *(Beantwoord, 2026-11-28: Polylang, gratis versie, zie de pluginlijst in [01 – Huidige situatie](01-current-situation.md). Nog na te gaan: of de plugin "Ray Enterprise Translation" (automatische vertaling) betalend is.)*
 7. Zijn er statistieken (Google Analytics, Jetpack-statistieken) over de bezoeken? *(Gedeeltelijk beantwoord, 2026-11-22: Jetpack Stats is actief in het beheerpaneel. Nog na te kijken: of er ook Google Analytics is, en welke pagina's het meest bezocht worden.)*
 8. Moet de site in 4 talen blijven (FR, NL, EN, DE), of is Duits niet meer nodig?
@@ -39,7 +40,9 @@
 ## Huidige website – uit de pluginlijst (2026-11-28)
 Zie de pluginlijst in [01 – Huidige situatie](01-current-situation.md).
 
-22. Welke **PHP-versie** draait de server nu, en kan de hosting die optrekken? Wie kan dat aanvragen?
+22. Welke **PHP-versie** draait de server nu, en kan de hosting die optrekken? Wie kan dat aanvragen? **Heel dringend.**
+    - **To do:** contact opnemen met Matthias om te vragen of het ok is om PHP te updaten. *(2026-11-29)*
+    - **Belangrijk:** net vóór de update een verse back-up maken (bestanden én database) en downloaden.
 23. Waar komen de inhoudstypes **Bibliotheque** en **Audiotheque** vandaan (thema, eigen code in `functions.php`, of een *must-use plugin*)? Hoeveel items zitten erin? *(Gedeeltelijk beantwoord, 2026-11-28: er zijn geen must-use plugins, dus het thema of eigen code. Nog na te gaan welke van de twee, en hoeveel items.)*
 24. Waarvoor worden de drie **PublishPress**-plugins gebruikt? Welke gebruikersrollen bestaan er, en welke pagina's zijn afgeschermd?
 25. Maakt **UpdraftPlus** echt regelmatig back-ups? Hoe vaak, en waar worden ze bewaard (alleen op de server, of ook extern)? *(Beantwoord, 2026-11-28: bestanden en database één keer per maand, alleen op de webserver; er is geen externe opslag ingesteld. Nog te beslissen: welke externe opslag we koppelen (bv. Google Drive of Dropbox van de vzw), wie toegang krijgt tot dat account, en hoe vaak er een back-up gemaakt wordt.)*

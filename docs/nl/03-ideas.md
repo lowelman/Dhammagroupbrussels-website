@@ -68,7 +68,7 @@ Zoekwoorden die later op de website verwerkt worden (in titels, teksten en SEO-i
 ## Nieuwe ideeën
 <!-- Voeg hier nieuwe ideeën toe: - **Idee** – uitleg. *(naam, datum)* -->
 - **Snelle verbeteringen aan de huidige site**, nog voor de nieuwe site klaar is (bevindingen uit de pluginlijst, zie [01 – Huidige situatie](01-current-situation.md)). *(pluginlijst, 2026-11-28)*
-  - De **PHP-versie** laten optrekken bij de hosting (veiligheid; drie PublishPress-plugins kunnen nu niet bijwerken). Eerst een back-up maken.
+  - **Heel dringend:** de **PHP-versie** laten optrekken bij de hosting (veiligheid; drie PublishPress-plugins kunnen nu niet bijwerken). **Belangrijk:** net vóór de update eerst een verse back-up maken (bestanden én database) en die downloaden. Eerst toestemming vragen aan Matthias (zie de to-do in [01 – Huidige situatie](01-current-situation.md)).
   - **Query Monitor** uitschakelen: een ontwikkelaarstool die niet actief hoeft te zijn op de live site.
   - **Yoast SEO** activeren en de basisinstellingen invullen (titels, beschrijvingen, sitemap): de plugin is al geïnstalleerd maar staat uit. Kan helpen voor de positie in Google (zie 5. Vindbaarheid).
   - De kapotte placeholder `[cookies_policy_link]` in de Nederlandse cookiebanner herstellen.

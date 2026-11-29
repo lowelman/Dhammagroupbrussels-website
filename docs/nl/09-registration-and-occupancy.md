@@ -60,12 +60,45 @@ Ook als het systeem werkt, moet de coördinator kunnen ingrijpen naarmate de ins
 - iemand van de wachtlijst manueel bevestigen;
 - een regel uit 3 uitzonderlijk negeren voor één deelnemer.
 
-## 6. Open vragen
+## 6. Huidige werkwijze (vandaag)
+> **Voorlopige versie.** Snel genoteerd door LH; wordt later verduidelijkt en aangevuld.
+
+Zo verwerkt de inschrijvingscoördinator vandaag een inschrijving:
+
+**A. Nieuwe inschrijving ontvangen (Google Forms)**
+1. Er komt een **e-mail** binnen van Google Forms: er is een nieuw formulier ingevuld.
+2. Open het formulier in Google Forms, ga naar het tabblad **Réponses** (Antwoorden) en klik op **Openen in Sheets**.
+3. In de gekoppelde Google Sheet staat elke inschrijving op een eigen **rij**.
+4. **Kopieer alle rijen** uit de sheet.
+
+**B. Overzetten naar het "Tableau de Pascal"**
+
+5. Open het **"Tableau de Pascal"** (spreadsheet gemaakt in OpenOffice / LibreOffice Calc) en **activeer de macro's**.
+6. Open het tabblad **Formulaire des méditants**.
+7. **Wis alles** onder de markering **Effacer**.
+8. **Plak** alle gekopieerde rijen uit de Google Sheet.
+9. Klik op de **Transfer**-knop:
+   - naast **Bénévoles** → voor de vrijwilligers;
+   - naast **Méditants** → voor de mediteerders.
+
+**C. Afwerken**
+
+10. Kies in het tabblad **Participants** manueel het **type kamer (CH)** voor elke deelnemer.
+11. Open het tabblad **Caisse** (kas). *(vervolg in te vullen)*
+
+**Nog te verduidelijken**
+- Worden telkens **alle** rijen gekopieerd (ook de reeds verwerkte), of alleen de nieuwe?
+- Wat gebeurt er precies bij "Transfer"? Worden dubbele inschrijvingen herkend?
+- Wat betekent "CH" precies (chambre = kamertype?) en welke waarden zijn mogelijk?
+- Wat gebeurt er in het tabblad **Caisse**, en welke stappen volgen daarna (bevestiging aan de deelnemer, betaling, beddenverdeling)?
+- Is er één Google Form (en één sheet) per retraite, of één voor alles?
+
+## 7. Open vragen
 1. Hoe gebeurt de verdeling van de bedden vandaag in het "Tableau de Pascal"? Wat werkt goed en wat niet?
 2. Hoe vaak komen gedeeltelijke inschrijvingen voor, en voor welke duur meestal?
 3. Gebeurt het dat een slaapzaal van mannen naar vrouwen wisselt (of omgekeerd) afhankelijk van de inschrijvingen?
 4. Hoeveel bedden zijn er gemiddeld nodig voor de leraar en de vrijwilligers?
 
-## 7. Bronnen
+## 8. Bronnen
 - Idee van Laurent (A-14d) en opmerking van LH in [03 – Ideeën](03-ideas.md).
 - Het "Tableau de Pascal" (nog in te kijken, zie [06 – Open vragen](06-open-questions.md), vraag 9).

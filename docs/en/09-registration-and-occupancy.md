@@ -60,12 +60,45 @@ Even when the system works, the coordinator must be able to intervene as registr
 - manually confirm someone from the waiting list;
 - exceptionally ignore a rule from 3 for one participant.
 
-## 6. Open questions
+## 6. Current procedure (today)
+> **Draft version.** Quickly noted by LH; will be clarified and completed later.
+
+This is how the registration coordinator processes a registration today:
+
+**A. New registration received (Google Forms)**
+1. An **e-mail** arrives from Google Forms: a new form has been submitted.
+2. Open the form in Google Forms, go to the **Réponses** (Responses) tab and click **Open in Sheets**.
+3. In the linked Google Sheet, each registration is on its own **row**.
+4. **Copy all the rows** from the sheet.
+
+**B. Transferring to the "Tableau de Pascal"**
+
+5. Open the **"Tableau de Pascal"** (spreadsheet made in OpenOffice / LibreOffice Calc) and **enable the macros**.
+6. Open the **Formulaire des méditants** tab.
+7. **Clear everything** below the **Effacer** marker.
+8. **Paste** all the rows copied from the Google Sheet.
+9. Click the **Transfer** button:
+   - next to **Bénévoles** → for the volunteers;
+   - next to **Méditants** → for the meditators.
+
+**C. Finishing**
+
+10. In the **Participants** tab, manually choose the **room type (CH)** for each participant.
+11. Open the **Caisse** (cash) tab. *(rest to be filled in)*
+
+**Still to be clarified**
+- Are **all** rows copied every time (including those already processed), or only the new ones?
+- What exactly happens with "Transfer"? Are duplicate registrations detected?
+- What exactly does "CH" mean (chambre = room type?) and which values are possible?
+- What happens in the **Caisse** tab, and which steps follow (confirmation to the participant, payment, bed allocation)?
+- Is there one Google Form (and one sheet) per retreat, or one for everything?
+
+## 7. Open questions
 1. How are beds allocated today in the "Tableau de Pascal"? What works well and what doesn't?
 2. How often do partial registrations occur, and for what length of stay usually?
 3. Does it happen that a dormitory switches from men to women (or vice versa) depending on the registrations?
 4. How many beds are needed on average for the teacher and the volunteers?
 
-## 7. Sources
+## 8. Sources
 - Idea by Laurent (A-14d) and comment by LH in [03 – Ideas](03-ideas.md).
 - The "Tableau de Pascal" (still to be consulted, see [06 – Open questions](06-open-questions.md), question 9).
