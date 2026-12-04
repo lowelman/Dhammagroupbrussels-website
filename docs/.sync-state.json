@@ -10,14 +10,14 @@
                                          "nl":  "45909F0AAE05C34709FD34D294FE10F4ABC105BB16697405544E73A3913273AD"
                                      },
     "03-ideas.md":  {
-                        "en":  "D5E00F1770F38B9C9FCA00773AEE6D3C694B3F894B8CA6A1C8DF4D0A45828843",
-                        "fr":  "9304ADA7244A3A3F91CA6013CE25BCCE2ECD4CBD4F34CC6D9382D0A4F4B7C564",
-                        "nl":  "BCF62F36A8E898D5F8040A14C0F5D75DE41E8184AC2A5F13641FB59028D63EB0"
+                        "en":  "B15F5DD8FE83DCA78E65BAED6642FD6334F1343DB73E123DC5755010B064AC69",
+                        "fr":  "C5FFDB5B387738B2A82A7D07B3C6A91078B4F34F34EBFD0E23BE18477E85D887",
+                        "nl":  "1A2009206AD0ACA34DEA4F28A744308C56563BA4A3CBE257E41FAC23A42FB41A"
                     },
     "04-technology-and-architecture.md":  {
-                                              "en":  "FF9027E7EA9CE5F95A70C4B2CB0189D50F17D70E307A466C7D156095BAAD98F0",
-                                              "fr":  "A16812F5168D54D76FDFEA1DA3850C0EDCF2EF0C631653357F40C2CFA3CF6A41",
-                                              "nl":  "1396920978B9496616AD10C47FBB8C0FE26B63FAD09BA9C5E21B11C518751E6D"
+                                              "en":  "8605E030EF002B55A543A485F55A9F05DE1CDC80F1D39B95A56A429F5FD208C4",
+                                              "fr":  "C627107C3580B75503F6EE93B925E77F2E11A1939A7BBEA7E5DDA227F41CCB32",
+                                              "nl":  "5C8479E57A9CF04AE0E59DA8F293287E030BDFD3F8B900163262B4908460154C"
                                           },
     "05-decisions.md":  {
                             "en":  "BFE7A196E9773FC2D5FCC0CB9BAB1B4E04AD4C82D529042C1EF102B302A9134E",
@@ -25,9 +25,9 @@
                             "nl":  "1CC557CCB352C0CED4535701B6E6CA41A98BFD6F9DBDCB9E864B4014F4256C35"
                         },
     "06-open-questions.md":  {
-                                 "en":  "FB0B1D32736A5C053E415E0449D0BD0542FF46BA67ADE1D0A768ABEEF6B55708",
-                                 "fr":  "1DA76C68AE2DE907356453DE16F37B11A5586E4B17E62999942C0744B69DF1B2",
-                                 "nl":  "2227EF7D1687E601B5651D03AEC25293C615F31E368C82CC22BA8CDCBE205BCA"
+                                 "en":  "3C87017FD68A5802E063CA1780A3E2DE767ECD2342A65AB4EA9F165A706B5DC1",
+                                 "fr":  "349F225ACB70FA2892EB858B637876F093084151B477A31CD636A6CD826EE3A6",
+                                 "nl":  "35A9C7869EA75E45F7E938D87FBE072CE0955EC554EDF36E5F32267E9EA22681"
                              },
     "07-way-of-working.md":  {
                                  "en":  "DB8ED85F3ACC7C9822A6B24EA4F0B9C8947995FFCAA577A50C470CDD8B3ED9A4",
@@ -43,5 +43,10 @@
                                              "en":  "496DDF5C4E5373252A25EB20E1D99B9F7D78ED9E12DC3E51FD0CCDA25381C703",
                                              "fr":  "7E0C10382D9BBCD29FFF4672D776B9EB1BA7744875CD7E969C2AF2052010646B",
                                              "nl":  "0B6EB3B36B8058A0F80F6296FDD386017002C94B98FB890F34B834B7B7A06471"
-                                         }
+                                         },
+    "10-wordpress-vs-laravel.md":  {
+                                       "en":  "870F0D60BA25BD29AAE7FB2E77A7034097428DF58BB1B8B50512DBD622B05AB0",
+                                       "fr":  "5A4CA3B26B12A2EED87E45D4DF64630549834BB362044041959E458B8B042BAA",
+                                       "nl":  "7AEB717DC9323429F86E0429C08277BE6C2990BAA88ACFE8B644302ABF5265C9"
+                                   }
 }

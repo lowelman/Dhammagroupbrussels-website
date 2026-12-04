@@ -14,6 +14,7 @@ Pourquoi WordPress convient :
 Alternatives envisagées (déconseillées pour l'instant) :
 - **Site sur mesure** (p. ex. un framework JavaScript moderne) : liberté maximale, mais chaque modification demande un développeur → trop dépendant d'une seule personne.
 - **Site statique + plateforme de réservation externe** (p. ex. Eventbrite) : rapide et bon marché, mais les bénévoles ne peuvent pas facilement modifier le contenu, et les plateformes externes prennent des frais et limitent le processus d'approbation.
+- **Laravel** (framework PHP) : comparaison détaillée avec WordPress, y compris les limites de WordPress à long terme, dans [10 – WordPress ou Laravel ?](10-wordpress-vs-laravel.md). *(2026-12-04)*
 
 ## Briques (proposition)
 | Besoin | Option(s) | Remarques |
@@ -36,6 +37,8 @@ Alternatives envisagées (déconseillées pour l'instant) :
 - **Variantes de prix** et le modèle du dāna / contribution libre pour l'enseignement.
 - **Virement** comme alternative au paiement en ligne.
 - Rappel / suivi du nombre d'inscriptions (p. ex. 10 = peu, 15 = ok, 20 = bien).
+- **Détecter les nouveaux** lors de l'inscription et leur envoyer un e-mail séparé avec plus d'explications, auquel ils peuvent répondre (pas de no-reply). *(voir [03 – Idées](03-ideas.md), 2026-12-04)*
+- **E-mails automatiques** sur la base des données d'inscription : rappel avant la retraite, rappel de paiement pour ceux qui n'ont pas encore payé, etc. Il faut aussi pour cela un *plugin SMTP*, pour que les e-mails n'arrivent pas dans les spams (voir la question ouverte 31 dans [06 – Questions ouvertes](06-open-questions.md)). *(2026-12-04)*
 
 Ces exigences sont la partie la plus complexe du projet. Le choix du plugin d'inscription en dépendra. Nous testerons donc 2–3 options sur un site de test avant de décider.
 

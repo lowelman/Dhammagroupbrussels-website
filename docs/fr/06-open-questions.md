@@ -49,3 +49,21 @@ Voir la liste des plugins dans [01 – Situation actuelle](01-current-situation.
 26. **Ray Enterprise Translation** (traduction automatique) est-il payant, et est-il encore utilisé ?
 27. Pourquoi **Query Monitor** (outil de développeur) est-il activé, et peut-il être désactivé ? Pourquoi **Yoast SEO** est-il désactivé ?
 28. Qu'est-ce que le **drop-in** mentionné dans la liste des plugins (généralement un fichier de mise en cache) ?
+
+## Nouveau site – code et sauvegardes
+29. Quelles parties du nouveau site mettons-nous dans **Git/GitHub**, et comment organisons-nous les **sauvegardes** ? *(2026-12-02)*
+    - Approche habituelle : uniquement le **code** dans Git (thème propre ou thème enfant, plugins ou extraits de code propres, la liste des plugins utilisés et de leurs versions, les fichiers Docker pour le développement local). WordPress lui-même et les plugins de tiers sont réinstallés et ne sont pas conservés dans Git.
+    - **Jamais** dans Git, même pas dans un dépôt privé : la **base de données** (contient des données personnelles des participants), les **uploads** (photos, PDF) et `wp-config.php` (mots de passe et clés secrètes). La base de données et les uploads sont protégés par des **sauvegardes** (voir la question 25).
+    - Encore à décider : (a) l'approche simple (uniquement le thème et le code propre dans Git) ou une configuration plus avancée (p. ex. Bedrock avec Composer et déploiement automatique via GitHub Actions) ; (b) le même dépôt que les documents du projet ou un dépôt séparé ; (c) à quelle fréquence et où les sauvegardes sont conservées, et qui y a accès.
+
+## Nouveau site – système d'inscription et e-mails
+30. Pouvons-nous intégrer un **système d'inscription automatique** (une « app ») dans WordPress ? *(LH, 2026-12-04)*
+    *(Partiellement répondu, 2026-12-04 : **oui**, de trois manières. Voir aussi [04 – Technologie et architecture](04-technology-and-architecture.md).)*
+    - **a) Un plugin WordPress** (recommandé) : le système d'inscription tourne dans le site lui-même et les données sont stockées dans notre propre base de données. Exemples : *Events Manager Pro*, *WooCommerce* + une extension de réservation, ou un plugin de formulaires comme *Fluent Forms* ou *Gravity Forms*. Le paiement via Mollie est possible avec la plupart de ces plugins.
+    - **b) Une plateforme de réservation externe** affichée dans le site (p. ex. avec un widget ou une *iframe*, une fenêtre d'un autre site à l'intérieur d'une page). Rapide à mettre en place, mais cela coûte par inscription, les données sont stockées par une autre entreprise, et le processus d'approbation est difficile à adapter.
+    - **c) Un plugin propre sur mesure** : correspond exactement aux besoins, mais l'entretien dépend alors d'un seul développeur.
+    - **Reste à voir :** aucun plugin standard ne pourra probablement faire tout ce dont nous avons besoin (capacité par sexe et type de chambre, inscription pour une partie d'une retraite, approbation manuelle, détection des nouveaux, e-mails automatiques ; voir [09 – Inscriptions et taux d'occupation](09-registration-and-occupancy.md)). C'est pourquoi nous testerons 2–3 plugins sur le site de test. Ce qui manque pourrait éventuellement être ajouté avec une petite extension propre par-dessus le plugin choisi.
+31. Comment faire en sorte que les **e-mails automatiques du site** arrivent bien et ne finissent pas dans les spams ? *(LH, 2026-12-04)*
+    - Par défaut, WordPress envoie les e-mails via le serveur web. Ils arrivent souvent dans les spams. Solution : un *plugin SMTP* (p. ex. *WP Mail SMTP* ou *FluentSMTP*) qui envoie les e-mails via un vrai service de messagerie (p. ex. la boîte mail de l'asbl, ou un service comme Brevo ou Mailgun).
+    - Pour cela, le domaine `dhammagroupbrussels.be` doit recevoir les bons réglages DNS (*SPF*, *DKIM* et *DMARC* : des enregistrements techniques qui prouvent que les e-mails viennent vraiment de notre domaine). À vérifier : où le domaine est géré et qui peut le configurer (voir aussi la question 5).
+    - Encore à décider : depuis quelle adresse et via quel service les e-mails sont envoyés, et ce que cela coûte.

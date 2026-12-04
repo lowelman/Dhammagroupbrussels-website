@@ -16,6 +16,7 @@ Project to modernise https://dhammagroupbrussels.be/: a mobile-friendly site, a 
 | 07 | [Way of working](docs/en/07-way-of-working.md) | [Méthode de travail](docs/fr/07-way-of-working.md) | [Werkwijze](docs/nl/07-way-of-working.md) |
 | 08 | [Translation workflow](docs/en/08-translation-workflow.md) | [Processus de traduction](docs/fr/08-translation-workflow.md) | [Vertaalworkflow](docs/nl/08-translation-workflow.md) |
 | 09 | [Registration and occupancy](docs/en/09-registration-and-occupancy.md) | [Inscriptions et taux d'occupation](docs/fr/09-registration-and-occupancy.md) | [Inschrijvingen en bezetting](docs/nl/09-registration-and-occupancy.md) |
+| 10 | [WordPress or Laravel?](docs/en/10-wordpress-vs-laravel.md) | [WordPress ou Laravel ?](docs/fr/10-wordpress-vs-laravel.md) | [WordPress of Laravel?](docs/nl/10-wordpress-vs-laravel.md) |
 
 ## Contributing · Contribuer · Bijdragen
 - **EN:** Only the document maintainer edits the files in `docs/` (decision D7). To share an idea, remark, correction or question, open an issue with the form **Issues → New issue → "Input for the project documents"**. Write in English, French or Dutch; the translations are synced with `/sync-translations` (see 07 and 08).

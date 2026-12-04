@@ -49,3 +49,21 @@ See the plugin list in [01 – Current situation](01-current-situation.md).
 26. Is **Ray Enterprise Translation** (automatic translation) paid, and is it still used?
 27. Why is **Query Monitor** (developer tool) switched on, and may it be deactivated? Why is **Yoast SEO** switched off?
 28. What is the **drop-in** mentioned in the plugin list (usually a caching file)?
+
+## New website – code and backups
+29. What parts of the new website do we put in **Git/GitHub**, and how do we organise the **backups**? *(2026-12-02)*
+    - Usual approach: only the **code** in Git (own theme or child theme, own plugins or code snippets, the list of plugins and versions used, the Docker files for local development). WordPress itself and third-party plugins are reinstalled and not stored in Git.
+    - **Never** in Git, not even in a private repository: the **database** (contains personal data of participants), the **uploads** (photos, PDFs) and `wp-config.php` (passwords and secret keys). The database and uploads are protected with **backups** (see question 25).
+    - Still to decide: (a) the simple approach (only theme and own code in Git) or a more advanced setup (e.g. Bedrock with Composer and automatic deployment via GitHub Actions); (b) the same repository as the project documents or a separate one; (c) how often and where the backups are stored, and who has access.
+
+## New website – registration system and e-mails
+30. Can we integrate an **automatic registration system** (an "app") into WordPress? *(LH, 2026-12-04)*
+    *(Partly answered, 2026-12-04: **yes**, in three ways. See also [04 – Technology and architecture](04-technology-and-architecture.md).)*
+    - **a) A WordPress plugin** (recommended): the registration system runs inside the website itself and the data is stored in our own database. Examples: *Events Manager Pro*, *WooCommerce* + a booking extension, or a form plugin such as *Fluent Forms* or *Gravity Forms*. Payment via Mollie is possible with most of these plugins.
+    - **b) An external booking platform** shown inside the site (e.g. with a widget or *iframe*, a window of another site inside a page). Quick to set up, but it costs money per registration, the data is stored by another company, and the approval process is hard to adapt.
+    - **c) A custom-built plugin**: fits exactly, but then maintenance depends on one developer.
+    - **Still to find out:** probably no standard plugin can do everything we need (capacity per gender and room type, registering for part of a retreat, manual approval, detecting newcomers, automatic e-mails; see [09 – Registration and occupancy](09-registration-and-occupancy.md)). That is why we will test 2–3 plugins on the test site. Whatever is missing could be added with a small custom extension on top of the chosen plugin.
+31. How do we make sure **automatic e-mails from the website** arrive properly and do not end up in spam? *(LH, 2026-12-04)*
+    - By default WordPress sends e-mails through the web server. These often end up in spam. Solution: an *SMTP plugin* (e.g. *WP Mail SMTP* or *FluentSMTP*) that sends the e-mails through a real e-mail service (e.g. the mailbox of the asbl, or a service such as Brevo or Mailgun).
+    - For this, the domain `dhammagroupbrussels.be` needs the right DNS settings (*SPF*, *DKIM* and *DMARC*: technical records that prove the e-mails really come from our domain). To find out: where the domain is managed and who can set this up (see also question 5).
+    - Still to decide: from which address and through which service the e-mails are sent, and what it costs.

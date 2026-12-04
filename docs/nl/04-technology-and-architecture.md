@@ -14,6 +14,7 @@ Waarom WordPress past:
 Overwogen alternatieven (voorlopig afgeraden):
 - **Maatwerksite** (bv. een modern JavaScript-framework): maximale vrijheid, maar voor elke wijziging is een ontwikkelaar nodig → te afhankelijk van één persoon.
 - **Statische site + extern boekingsplatform** (bv. Eventbrite): snel en goedkoop, maar vrijwilligers kunnen niet makkelijk zelf aanpassen, en externe platformen rekenen kosten aan en beperken het goedkeuringsproces.
+- **Laravel** (PHP-framework): uitgebreide vergelijking met WordPress, inclusief de beperkingen van WordPress op lange termijn, in [10 – WordPress of Laravel?](10-wordpress-vs-laravel.md). *(2026-12-04)*
 
 ## Bouwstenen (voorstel)
 | Behoefte | Optie(s) | Opmerkingen |
@@ -36,6 +37,8 @@ Overwogen alternatieven (voorlopig afgeraden):
 - **Prijsvarianten** en het dāna-model / de vrije bijdrage voor het onderricht.
 - **Overschrijving** als alternatief voor online betalen.
 - Herinnering / opvolging van het aantal inschrijvingen (bv. 10 = weinig, 15 = ok, 20 = goed).
+- **Nieuwkomers herkennen** bij de inschrijving en hen een aparte e-mail met meer uitleg sturen, waarop ze kunnen antwoorden (geen no-reply). *(zie [03 – Ideeën](03-ideas.md), 2026-12-04)*
+- **Automatische e-mails** op basis van de inschrijvingsgegevens: herinnering voor de retraite, betalingsherinnering voor wie nog niet betaald heeft, enz. Hiervoor is ook een *SMTP-plugin* nodig, zodat de mails niet in de spam belanden (zie open vraag 31 in [06 – Open vragen](06-open-questions.md)). *(2026-12-04)*
 
 Deze vereisten zijn het meest complexe deel van het project. De keuze van de inschrijvingsplugin hangt ervan af. Daarom testen we 2–3 opties op een testsite voor we beslissen.
 

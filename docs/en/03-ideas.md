@@ -29,6 +29,15 @@
   - **LH – important:** the fact that the dormitories are not all the same size, that men and women sleep separately, and that some people register for only part of the retreat (e.g. 5 of the 10 days) makes automating registrations complex if the goal is maximum occupancy. Design choices will have to be made, and once the system is up and running, it may need to allow manual intervention as registrations come in. This is an important topic that is best documented in a separate file.
 - **Human follow-up remains important**: newcomers may go to the wrong location and must be informed correctly. Bruno suggests allowing direct payment only for people who have already done a retreat; others wait for confirmation from the registration coordinator. *(A-14e, Christine and Bruno)*
   - LH: valid point. In fact every registration should probably be approved manually, but this process must be made as easy (automatic) as possible. One option is, for example, that newcomers are detected and shown a separate e-mail or page that they must read carefully and approve before they can complete the registration process.
+- **Detect newcomers and inform them separately.** Anyone registering for their first Vipassana retreat must be recognised by the system and receives a **separate e-mail with more explanation** (what a retreat involves, practical arrangements, what to bring, …). *(LH, 2026-12-04)*
+  - Detection can be done e.g. with a mandatory question in the registration form ("Have you done a Vipassana retreat before?"), and/or by comparing the e-mail address with earlier registrations in the database.
+  - **No no-reply address**: the newcomer must be able to reply to this e-mail with further questions. The reply goes e.g. to the registration coordinator of that retreat (via the *Reply-To* address of the e-mail), or to a shared mailbox of the asbl.
+  - See also the idea above: the newcomer reads and confirms the explanation before the registration is complete.
+- **Automatic e-mails using data from the database.** The website itself sends e-mails based on the registration data, e.g.: *(LH, 2026-12-04)*
+  - a **reminder** to registered participants a few days before the retreat (with date, address, what to bring, …);
+  - a **payment reminder** to those who have not paid yet;
+  - possibly also: a confirmation after registration, a message on approval (with payment link), a message when a place becomes free on the waiting list.
+  - These e-mails too should preferably use an address people can reply to. Technical points of attention (e-mails ending up in spam): see open question 31 in [06 – Open questions](06-open-questions.md).
 
 ## 3. Message and positioning
 - **Show the range of formats**: practising vipassana for an evening, a day, a weekend or a week (within the two-week retreats). Many people wrongly think Goenka is the only vipassana school and that the 10-day format is unavoidable. Highlight keywords: vipassana, weekend, day, evening, retreats. *(A-7, Laurent)*

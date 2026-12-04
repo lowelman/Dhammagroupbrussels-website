@@ -14,6 +14,7 @@ Why WordPress fits:
 Alternatives considered (not recommended for now):
 - **Custom-built site** (e.g. a modern JavaScript framework): maximum freedom, but needs a developer for every change → too dependent on one person.
 - **Static site + external booking platform** (e.g. Eventbrite): fast and cheap, but volunteers can't easily edit, and external platforms charge fees and limit the approval process.
+- **Laravel** (PHP framework): detailed comparison with WordPress, including the long-term limitations of WordPress, in [10 – WordPress or Laravel?](10-wordpress-vs-laravel.md). *(2026-12-04)*
 
 ## Building blocks (proposal)
 | Need | Option(s) | Notes |
@@ -36,6 +37,8 @@ Alternatives considered (not recommended for now):
 - **Price variants** and the dāna / free contribution model for teaching.
 - **Bank transfer** as alternative to online payment.
 - Reminder / follow-up of the number of registrations (e.g. 10 = low, 15 = OK, 20 = good).
+- **Detect newcomers** at registration and send them a separate e-mail with more explanation, to which they can reply (no no-reply). *(see [03 – Ideas](03-ideas.md), 2026-12-04)*
+- **Automatic e-mails** based on the registration data: reminder before the retreat, payment reminder for those who have not paid yet, etc. This also requires an *SMTP plugin*, so that the e-mails do not end up in spam (see open question 31 in [06 – Open questions](06-open-questions.md)). *(2026-12-04)*
 
 These requirements are the most complex part of the project. The choice of registration plugin will depend on them, so we will test 2–3 options on a test site before deciding.
 

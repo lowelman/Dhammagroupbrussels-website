@@ -49,3 +49,21 @@ Zie de pluginlijst in [01 – Huidige situatie](01-current-situation.md).
 26. Is **Ray Enterprise Translation** (automatische vertaling) betalend, en wordt het nog gebruikt?
 27. Waarom staat **Query Monitor** (ontwikkelaarstool) aan, en mag het uitgeschakeld worden? Waarom staat **Yoast SEO** uit?
 28. Wat is de **drop-in** die in de pluginlijst vermeld wordt (meestal een cachingbestand)?
+
+## Nieuwe website – code en back-ups
+29. Wat zetten we van de nieuwe website in **Git/GitHub**, en hoe regelen we de **back-ups**? *(2026-12-02)*
+    - Gebruikelijke aanpak: alleen de **code** in Git (eigen thema of child theme, eigen plugins of codefragmenten, de lijst van gebruikte plugins en versies, de Docker-bestanden voor lokale ontwikkeling). WordPress zelf en plugins van anderen worden opnieuw geïnstalleerd en niet in Git bewaard.
+    - **Nooit** in Git, ook niet in een privé-repository: de **database** (bevat persoonsgegevens van deelnemers), de **uploads** (foto's, pdf's) en `wp-config.php` (wachtwoorden en geheime sleutels). Database en uploads worden beschermd met **back-ups** (zie vraag 25).
+    - Nog te beslissen: (a) de eenvoudige aanpak (alleen thema en eigen code in Git) of een geavanceerdere opzet (bv. Bedrock met Composer en automatisch uitrollen via GitHub Actions); (b) dezelfde repository als de projectdocumenten of een aparte; (c) hoe vaak en waar de back-ups bewaard worden, en wie toegang heeft.
+
+## Nieuwe website – inschrijvingssysteem en e-mails
+30. Kunnen we een **automatisch inschrijvingssysteem** (een "app") in WordPress integreren? *(LH, 2026-12-04)*
+    *(Gedeeltelijk beantwoord, 2026-12-04: **ja**, op drie manieren. Zie ook [04 – Technologie en architectuur](04-technology-and-architecture.md).)*
+    - **a) Een WordPress-plugin** (aanbevolen): het inschrijvingssysteem draait in de website zelf en de gegevens staan in de eigen database. Voorbeelden: *Events Manager Pro*, *WooCommerce* + een boekingsuitbreiding, of een formulierplugin zoals *Fluent Forms* of *Gravity Forms*. Betalen via Mollie kan met de meeste van deze plugins.
+    - **b) Een extern boekingsplatform** dat in de site getoond wordt (bv. met een widget of *iframe*, een venster van een andere site binnen een pagina). Snel op te zetten, maar het kost per inschrijving, de gegevens staan bij een ander bedrijf, en het goedkeuringsproces is moeilijk aan te passen.
+    - **c) Een eigen plugin op maat**: past precies, maar dan hangt het onderhoud af van één ontwikkelaar.
+    - **Wat nog moet blijken:** geen enkele standaardplugin zal waarschijnlijk alles kunnen wat we nodig hebben (capaciteit per geslacht en kamertype, inschrijven voor een deel van een retraite, manuele goedkeuring, nieuwkomers herkennen, automatische e-mails; zie [09 – Inschrijvingen en bezetting](09-registration-and-occupancy.md)). Daarom 2–3 plugins testen op de testsite. Wat ontbreekt, kan eventueel met een kleine eigen uitbreiding bovenop de gekozen plugin.
+31. Hoe zorgen we dat **automatische e-mails van de website** goed aankomen en niet in de spam belanden? *(LH, 2026-12-04)*
+    - WordPress verstuurt standaard e-mails via de webserver. Die komen vaak in de spam terecht. Oplossing: een *SMTP-plugin* (bv. *WP Mail SMTP* of *FluentSMTP*) die de mails verstuurt via een echte e-maildienst (bv. de mailbox van de vzw, of een dienst zoals Brevo of Mailgun).
+    - Het domein `dhammagroupbrussels.be` moet daarvoor de juiste DNS-instellingen krijgen (*SPF*, *DKIM* en *DMARC*: technische records die bewijzen dat de mails echt van ons domein komen). Na te gaan: waar het domein beheerd wordt en wie dat kan instellen (zie ook vraag 5).
+    - Nog te beslissen: via welk adres en welke dienst de mails vertrokken worden, en wat de kosten zijn.
