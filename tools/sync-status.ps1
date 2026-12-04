@@ -5,6 +5,8 @@
 .DESCRIPTION
   Compares the SHA-256 hash ("fingerprint") of every Markdown file in docs/en, docs/fr
   and docs/nl with the hash stored in docs/.sync-state.json at the last sync.
+  Line endings are normalised before hashing (Windows CRLF is treated as LF), so a file
+  that Git only rewrote with different line endings is NOT reported as changed.
   Statuses: unchanged, changed, new (not in the sync state yet), missing (file does not exist).
 
   With -Update, the current hashes are written to docs/.sync-state.json
@@ -44,6 +46,16 @@ if (Test-Path $stateFile) {
     }
 }
 
+# Hash of the file's text with line endings normalised to LF (CRLF and lone CR become LF),
+# so that only real content changes count, not line-ending conversions by Git.
+$sha256 = [System.Security.Cryptography.SHA256]::Create()
+function Get-NormalizedHash([string]$Path) {
+    $text  = [System.IO.File]::ReadAllText($Path, [System.Text.Encoding]::UTF8)
+    $text  = $text -replace "`r`n", "`n" -replace "`r", "`n"
+    $bytes = [System.Text.Encoding]::UTF8.GetBytes($text)
+    return ([System.BitConverter]::ToString($sha256.ComputeHash($bytes)) -replace '-', '')
+}
+
 $newState = [ordered]@{}
 $anyChange = $false
 
@@ -57,7 +69,7 @@ foreach ($name in $names) {
             $anyChange = $true
             continue
         }
-        $hash = (Get-FileHash -Path $path -Algorithm SHA256).Hash
+        $hash = Get-NormalizedHash $path
         $newState[$name][$lang] = $hash
         if (-not $state.ContainsKey($name) -or -not $state[$name].ContainsKey($lang)) {
             $statuses += "${lang}: new"
