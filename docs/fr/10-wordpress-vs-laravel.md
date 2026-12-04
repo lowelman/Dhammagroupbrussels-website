@@ -99,9 +99,53 @@ Si le système d'inscription devient trop complexe pour WordPress à l'avenir, i
 
 Ainsi, chaque partie reçoit la plateforme qui lui convient le mieux. Ce n'est nécessaire que si WordPress ne suffit vraiment plus ; ce n'est pas un point de départ.
 
-## 6. Conclusion et conseil
+## 6. Un plugin d'inscription propre ?
+> **Préférence provisoire : l'option B** (voir D9 dans [05 – Décisions](05-decisions.md), statut *Proposée*). Cela doit encore être **étudié et discuté davantage** avant de faire un choix définitif. *(LH, 2026-12-04)*
+
+### 6.1 Est-ce difficile, un plugin propre ?
+Créer un plugin WordPress simple n'est pas difficile. Le système d'inscription décrit dans [09 – Inscriptions et taux d'occupation](09-registration-and-occupancy.md) est par contre un logiciel conséquent. Difficulté par élément :
+
+| Élément | Difficulté | Pourquoi |
+|---|---|---|
+| Formulaire d'inscription avec champs et contrôles | 🟢 Facile | Travail standard ; mais attention à la sécurité (contrôler les données saisies, protection contre l'abus du formulaire) |
+| Tableaux propres dans la base de données (inscriptions, lits, nuits) | 🟡 Moyen | Bien réfléchir au modèle de données est le travail le plus important ; les erreurs sont difficiles à corriger plus tard |
+| **Capacité par sexe × type de chambre, par nuit, séjours partiels** | 🔴 Difficile | Le cœur du système. Beaucoup de cas particuliers (p. ex. deux personnes qui réservent le dernier lit en même temps), tests approfondis nécessaires |
+| Écrans de gestion pour le coordinateur (aperçu par nuit, approuver, déplacer, ajuster la capacité) | 🟡–🔴 Moyen à difficile | Beaucoup d'écrans, et ils doivent être assez simples pour des bénévoles |
+| Paiement avec Mollie | 🟡 Moyen | Le *webhook* (Mollie signale au site quand le paiement a été effectué), paiements échoués ou remboursés, virements |
+| Détecter les nouveaux + e-mail séparé | 🟢 Facile | Question dans le formulaire et/ou recherche de l'adresse e-mail dans les inscriptions précédentes |
+| E-mails de rappel automatiques | 🟡 Moyen | Planification avec une vraie *tâche cron*, et un plugin SMTP pour que les e-mails n'arrivent pas dans les spams (voir la question 31 dans [06 – Questions ouvertes](06-open-questions.md)) |
+| Multilinguisme (FR/NL/EN) du formulaire et des e-mails | 🟡 Moyen | Rendre tous les textes traduisibles, fonctionner avec Polylang |
+| RGPD / vie privée | 🟡 Moyen | Sécuriser les données personnelles, les exporter et les effacer sur demande, durée de conservation |
+| Entretien à long terme | 🟡 Continu | À chaque nouvelle version de WordPress ou de PHP, vérifier si le plugin fonctionne encore |
+
+Estimation grossière pour le système **complet** : pour un développeur WordPress expérimenté, plutôt des semaines à quelques mois que des jours. Avec l'aide de l'IA, c'est faisable, mais quelqu'un doit comprendre, tester et entretenir le système. Il s'agit de données personnelles et de paiements, donc les erreurs ne sont pas anodines.
+
+### 6.2 Trois approches
+| Approche | Que construisons-nous nous-mêmes ? | Évaluation |
+|---|---|---|
+| **A. Tout dans un plugin propre** | Tout ce qui figure dans le tableau en 6.1 | Le plus de liberté, mais le plus de travail, et fortement dépendant d'un seul développeur |
+| **B. Plugin existant + petite extension propre** | Uniquement ce qui n'existe nulle part : surtout la **logique d'occupation** (capacité par catégorie et par nuit) et l'**aperçu pour le coordinateur**. Le formulaire, le paiement (Mollie) et les e-mails viennent d'un plugin de formulaires ou de réservation existant. | **Préférence provisoire** |
+| **C. Uniquement un plugin existant** | Rien ; les choix de conception de [09](09-registration-and-occupancy.md) deviennent plus simples (p. ex. capacité par catégorie pour toute la retraite au lieu de par nuit) | Le moins de travail ; n'atteint probablement pas tout ce que nous voulons |
+
+### 6.3 Pourquoi l'option B ?
+- Nous construisons **uniquement la partie qui n'existe vraiment nulle part**. Les formulaires, les paiements et les e-mails sont des problèmes résolus ; nous les laissons à un plugin entretenu par d'autres.
+- Le code propre reste **petit**, donc plus facile à comprendre, à tester et à transmettre.
+- Cela correspond à l'approche « nos propres adaptations dans un seul plugin propre, conservé dans Git » (voir 4).
+- Si l'extension propre devient quand même trop grande plus tard, c'est un signal pour envisager la solution hybride (voir 5).
+
+### 6.4 Encore à étudier et à discuter
+- **Quel plugin existant** est la meilleure base ? Notre propre code peut-il bien s'y « accrocher » ? Cela se fait via des *hooks* : des points fixes dans un plugin où du code propre peut intervenir, p. ex. « juste avant qu'une inscription soit enregistrée ». Le plugin offre-t-il assez de hooks, et sont-ils bien documentés ?
+- **Où sont stockées les données ?** Le plugin enregistre-t-il les inscriptions sous une forme que notre extension peut lire et compléter (p. ex. l'occupation par nuit), ou avons-nous besoin de notre propre tableau à côté de celui du plugin ?
+- **Et si le plugin change ?** Une mise à jour du plugin existant peut casser notre extension. Comment y faire face (tester d'abord sur le site de test) ?
+- **Qui entretient l'extension propre** à long terme, et comment s'assurer que plus d'une personne la comprend (documentation, code dans Git) ?
+- **Quels choix de conception** de [09](09-registration-and-occupancy.md) (K1–K6) déterminent la taille de l'extension propre ?
+- **L'introduire étape par étape ?** P. ex. tester d'abord une version simple (inscription, approbation, e-mails) pour une seule retraite, à côté de l'actuel « Tableau de Pascal », et n'ajouter l'occupation par nuit qu'ensuite.
+
+Méthode de travail : essayer 2–3 plugins candidats sur le site de test en gardant ces questions à l'esprit (voir aussi 7).
+
+## 7. Conclusion et conseil
 **Conseil : WordPress**, dans la ligne de D5.
-- Tout ce que nous voulons maintenant est possible avec WordPress. La plus grande partie avec des plugins existants ; pour le système d'inscription avec l'occupation (voir [09](09-registration-and-occupancy.md)) probablement avec des **compromis dans les choix de conception** ou un **petit plugin propre**.
+- Tout ce que nous voulons maintenant est possible avec WordPress. La plus grande partie avec des plugins existants ; pour le système d'inscription avec l'occupation (voir [09](09-registration-and-occupancy.md)) probablement avec des **compromis dans les choix de conception** ou un **petit plugin propre** par-dessus un plugin existant (option B, préférence provisoire, voir 6).
 - WordPress convient mieux à une organisation de bénévoles : les bénévoles peuvent modifier eux-mêmes, le contenu existant reste, les coûts restent bas et le projet ne dépend pas d'un seul programmeur.
 - Laravel n'est clairement meilleur que pour le système d'inscription lui-même. Cela ne justifie pas de reconstruire tout le site.
 
@@ -112,7 +156,7 @@ Ainsi, chaque partie reçoit la plateforme qui lui convient le mieux. Ce n'est n
 - le code propre par-dessus le plugin de réservation devient plus grand que le plugin lui-même ;
 - les coordinateurs doivent toujours beaucoup transférer manuellement (comme aujourd'hui vers le « Tableau de Pascal »).
 
-## 7. Encore à décider
+## 8. Encore à décider
 - D'accord avec le conseil (WordPress, avec la solution hybride comme solution de repli) ? → en cas d'accord, passer D5 de « Proposée » à « Acceptée » dans [05 – Décisions](05-decisions.md).
 - Quels 2–3 plugins de réservation testons-nous ? (voir [04 – Technologie et architecture](04-technology-and-architecture.md))
 - Quels choix de conception (K1–K6 dans [09](09-registration-and-occupancy.md)) sommes-nous prêts à simplifier si un plugin ne peut pas faire autrement ?

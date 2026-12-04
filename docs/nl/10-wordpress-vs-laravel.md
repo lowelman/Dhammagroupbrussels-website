@@ -99,9 +99,53 @@ Als het inschrijvingssysteem in de toekomst te complex wordt voor WordPress, hoe
 
 Zo krijgt elk onderdeel het platform dat er het best bij past. Dit is pas nodig als WordPress echt tekortschiet; het is geen startpunt.
 
-## 6. Conclusie en advies
+## 6. Een eigen inschrijvingsplugin?
+> **Voorlopige voorkeur: optie B** (zie D9 in [05 – Beslissingen](05-decisions.md), status *Voorgesteld*). Dit moet nog **verder bestudeerd en besproken** worden voor we het definitief kiezen. *(LH, 2026-12-04)*
+
+### 6.1 Hoe moeilijk is een eigen plugin?
+Een eenvoudige WordPress-plugin maken is niet moeilijk. Het inschrijvingssysteem uit [09 – Inschrijvingen en bezetting](09-registration-and-occupancy.md) is wel een flink stuk software. Moeilijkheid per onderdeel:
+
+| Onderdeel | Moeilijkheid | Waarom |
+|---|---|---|
+| Inschrijfformulier met velden en controles | 🟢 Eenvoudig | Standaardwerk; wel opletten voor veiligheid (invoer controleren, bescherming tegen misbruik van het formulier) |
+| Eigen tabellen in de database (inschrijvingen, bedden, nachten) | 🟡 Middel | Het datamodel goed uitdenken is het belangrijkste werk; fouten zijn later moeilijk te herstellen |
+| **Capaciteit per geslacht × kamertype, per nacht, deelverblijven** | 🔴 Moeilijk | Het hart van het systeem. Veel randgevallen (bv. twee mensen die tegelijk het laatste bed boeken), grondig testen nodig |
+| Beheerschermen voor de coördinator (overzicht per nacht, goedkeuren, verplaatsen, capaciteit aanpassen) | 🟡–🔴 Middel tot moeilijk | Veel schermen, en ze moeten eenvoudig genoeg zijn voor vrijwilligers |
+| Betalen met Mollie | 🟡 Middel | De *webhook* (Mollie meldt de site wanneer er betaald is), mislukte of terugbetaalde betalingen, overschrijvingen |
+| Nieuwkomers herkennen + aparte mail | 🟢 Eenvoudig | Vraag in het formulier en/of e-mailadres opzoeken in vroegere inschrijvingen |
+| Automatische herinneringsmails | 🟡 Middel | Planning met een echte *cron job*, en een SMTP-plugin zodat de mails niet in de spam belanden (zie vraag 31 in [06 – Open vragen](06-open-questions.md)) |
+| Meertaligheid (FR/NL/EN) van formulier en mails | 🟡 Middel | Alle teksten vertaalbaar maken, samenwerken met Polylang |
+| GDPR / privacy | 🟡 Middel | Persoonsgegevens beveiligen, exporteren en wissen op verzoek, bewaartermijn |
+| Onderhoud op lange termijn | 🟡 Doorlopend | Bij elke nieuwe versie van WordPress of PHP controleren of de plugin nog werkt |
+
+Ruwe inschatting voor het **volledige** systeem: voor een ervaren WordPress-ontwikkelaar eerder weken tot enkele maanden dan dagen. Met AI-hulp is het haalbaar, maar iemand moet het systeem begrijpen, testen en onderhouden. Het gaat over persoonsgegevens en betalingen, dus fouten zijn niet onschuldig.
+
+### 6.2 Drie aanpakken
+| Aanpak | Wat bouwen we zelf? | Beoordeling |
+|---|---|---|
+| **A. Alles in een eigen plugin** | Alles uit de tabel in 6.1 | Meeste vrijheid, maar meeste werk, en sterk afhankelijk van één ontwikkelaar |
+| **B. Bestaande plugin + kleine eigen uitbreiding** | Alleen wat nergens bestaat: vooral de **bezettingslogica** (capaciteit per categorie en per nacht) en het **overzicht voor de coördinator**. Formulier, betaling (Mollie) en e-mails komen van een bestaande formulier- of boekingsplugin. | **Voorlopige voorkeur** |
+| **C. Alleen een bestaande plugin** | Niets; de ontwerpkeuzes uit [09](09-registration-and-occupancy.md) worden eenvoudiger (bv. capaciteit per categorie voor de hele retraite in plaats van per nacht) | Minste werk; haalt waarschijnlijk niet alles wat we willen |
+
+### 6.3 Waarom optie B?
+- We bouwen **alleen het stuk dat echt nergens bestaat**. Formulieren, betalingen en e-mails zijn opgelost problemen; die laten we over aan een plugin die door anderen onderhouden wordt.
+- De eigen code blijft **klein**, dus makkelijker te begrijpen, te testen en over te dragen.
+- Het past bij de aanpak "eigen aanpassingen in één eigen plugin, bewaard in Git" (zie 4).
+- Als de eigen uitbreiding later toch te groot wordt, is dat een signaal om de hybride oplossing te overwegen (zie 5).
+
+### 6.4 Nog te bestuderen en te bespreken
+- **Welke bestaande plugin** is de beste basis? Kan onze eigen code er goed op "inhaken"? Dat gebeurt via *hooks*: vaste punten in een plugin waar eigen code kan meedoen, bv. "net voor een inschrijving opgeslagen wordt". Biedt de plugin genoeg hooks, en zijn ze goed gedocumenteerd?
+- **Waar staan de gegevens?** Bewaart de plugin de inschrijvingen in een vorm die onze uitbreiding kan lezen en aanvullen (bv. bezetting per nacht), of hebben we een eigen tabel nodig naast die van de plugin?
+- **Wat als de plugin verandert?** Een update van de bestaande plugin kan onze uitbreiding breken. Hoe vangen we dat op (eerst testen op de testsite)?
+- **Wie onderhoudt de eigen uitbreiding** op lange termijn, en hoe zorgen we dat meer dan één persoon ze begrijpt (documentatie, code in Git)?
+- **Welke ontwerpkeuzes** uit [09](09-registration-and-occupancy.md) (K1–K6) bepalen hoe groot de eigen uitbreiding wordt?
+- **Stap voor stap invoeren?** Bv. eerst een eenvoudige versie (inschrijven, goedkeuren, mails) bij één retraite testen, naast het huidige "Tableau de Pascal", en pas daarna de bezetting per nacht toevoegen.
+
+Werkwijze: 2–3 kandidaat-plugins op de testsite uitproberen met deze vragen in het achterhoofd (zie ook 7).
+
+## 7. Conclusie en advies
 **Advies: WordPress**, in lijn met D5.
-- Alles wat we nu willen, kan met WordPress. Het grootste deel met bestaande plugins; voor het inschrijvingssysteem met de bezetting (zie [09](09-registration-and-occupancy.md)) waarschijnlijk met **compromissen in de ontwerpkeuzes** of een **kleine eigen plugin**.
+- Alles wat we nu willen, kan met WordPress. Het grootste deel met bestaande plugins; voor het inschrijvingssysteem met de bezetting (zie [09](09-registration-and-occupancy.md)) waarschijnlijk met **compromissen in de ontwerpkeuzes** of een **kleine eigen plugin** bovenop een bestaande plugin (optie B, voorlopige voorkeur, zie 6).
 - WordPress past beter bij een vrijwilligersorganisatie: vrijwilligers kunnen zelf aanpassen, de bestaande inhoud blijft, de kosten blijven laag en het project hangt niet af van één programmeur.
 - Laravel is alleen duidelijk beter voor het inschrijvingssysteem zelf. Dat rechtvaardigt niet om de hele website opnieuw te bouwen.
 
@@ -112,7 +156,7 @@ Zo krijgt elk onderdeel het platform dat er het best bij past. Dit is pas nodig 
 - de eigen code bovenop de boekingsplugin wordt groter dan de plugin zelf;
 - de coördinatoren moeten nog steeds veel manueel overzetten (zoals vandaag naar het "Tableau de Pascal").
 
-## 7. Nog te beslissen
+## 8. Nog te beslissen
 - Akkoord met het advies (WordPress, met de hybride oplossing als uitwijkmogelijkheid)? → bij akkoord D5 van "Voorgesteld" naar "Aanvaard" in [05 – Beslissingen](05-decisions.md).
 - Welke 2–3 boekingsplugins testen we? (zie [04 – Technologie en architectuur](04-technology-and-architecture.md))
 - Welke ontwerpkeuzes (K1–K6 in [09](09-registration-and-occupancy.md)) zijn we bereid eenvoudiger te maken als een plugin het anders niet kan?

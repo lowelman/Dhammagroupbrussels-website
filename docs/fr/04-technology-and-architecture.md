@@ -42,6 +42,8 @@ Alternatives envisagées (déconseillées pour l'instant) :
 
 Ces exigences sont la partie la plus complexe du projet. Le choix du plugin d'inscription en dépendra. Nous testerons donc 2–3 options sur un site de test avant de décider.
 
+Préférence provisoire : un plugin existant + une petite extension propre pour ce qui n'existe nulle part (surtout la logique d'occupation). Encore à étudier et à discuter davantage : voir D9 dans [05 – Décisions](05-decisions.md) et le chapitre 6 dans [10 – WordPress ou Laravel ?](10-wordpress-vs-laravel.md). *(2026-12-04)*
+
 ## Environnements
 - **Développement local** sur l'ordinateur du développeur (avec Docker, voir ci-dessous).
 - **Staging / site de test** : une copie du site pour tester les modifications avant leur mise en ligne. Beaucoup d'hébergeurs le proposent.

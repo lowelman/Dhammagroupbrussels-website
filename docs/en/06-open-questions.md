@@ -67,3 +67,6 @@ See the plugin list in [01 – Current situation](01-current-situation.md).
     - By default WordPress sends e-mails through the web server. These often end up in spam. Solution: an *SMTP plugin* (e.g. *WP Mail SMTP* or *FluentSMTP*) that sends the e-mails through a real e-mail service (e.g. the mailbox of the asbl, or a service such as Brevo or Mailgun).
     - For this, the domain `dhammagroupbrussels.be` needs the right DNS settings (*SPF*, *DKIM* and *DMARC*: technical records that prove the e-mails really come from our domain). To find out: where the domain is managed and who can set this up (see also question 5).
     - Still to decide: from which address and through which service the e-mails are sent, and what it costs.
+32. Is **option B** (an existing plugin + a small custom extension) really the right approach for the registration system? *(LH, 2026-12-04)*
+    - Provisional preference, see D9 in [05 – Decisions](05-decisions.md). To be studied further and discussed with the team.
+    - The questions that still need answering here (which base plugin, where the data is stored, what happens with plugin updates, who maintains the extension, step-by-step introduction): see chapter 6.4 in [10 – WordPress or Laravel?](10-wordpress-vs-laravel.md).

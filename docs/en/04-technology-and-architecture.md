@@ -42,6 +42,8 @@ Alternatives considered (not recommended for now):
 
 These requirements are the most complex part of the project. The choice of registration plugin will depend on them, so we will test 2–3 options on a test site before deciding.
 
+Provisional preference: an existing plugin + a small custom extension for what does not exist anywhere (mainly the occupancy logic). Still to be studied and discussed further: see D9 in [05 – Decisions](05-decisions.md) and chapter 6 in [10 – WordPress or Laravel?](10-wordpress-vs-laravel.md). *(2026-12-04)*
+
 ## Environments
 - **Local development** on the developer's computer (with Docker, see below).
 - **Staging / test site**: a copy of the site to test changes before they go live. Many hosting providers offer this.

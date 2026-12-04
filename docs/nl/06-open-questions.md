@@ -67,3 +67,6 @@ Zie de pluginlijst in [01 – Huidige situatie](01-current-situation.md).
     - WordPress verstuurt standaard e-mails via de webserver. Die komen vaak in de spam terecht. Oplossing: een *SMTP-plugin* (bv. *WP Mail SMTP* of *FluentSMTP*) die de mails verstuurt via een echte e-maildienst (bv. de mailbox van de vzw, of een dienst zoals Brevo of Mailgun).
     - Het domein `dhammagroupbrussels.be` moet daarvoor de juiste DNS-instellingen krijgen (*SPF*, *DKIM* en *DMARC*: technische records die bewijzen dat de mails echt van ons domein komen). Na te gaan: waar het domein beheerd wordt en wie dat kan instellen (zie ook vraag 5).
     - Nog te beslissen: via welk adres en welke dienst de mails vertrokken worden, en wat de kosten zijn.
+32. Is **optie B** (een bestaande plugin + een kleine eigen uitbreiding) echt de goede aanpak voor het inschrijvingssysteem? *(LH, 2026-12-04)*
+    - Voorlopige voorkeur, zie D9 in [05 – Beslissingen](05-decisions.md). Verder te bestuderen en te bespreken met het team.
+    - De vragen die hierbij nog beantwoord moeten worden (welke basisplugin, waar de gegevens staan, wat bij updates van de plugin, wie de uitbreiding onderhoudt, stap voor stap invoeren): zie hoofdstuk 6.4 in [10 – WordPress of Laravel?](10-wordpress-vs-laravel.md).

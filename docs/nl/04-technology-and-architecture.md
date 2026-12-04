@@ -42,6 +42,8 @@ Overwogen alternatieven (voorlopig afgeraden):
 
 Deze vereisten zijn het meest complexe deel van het project. De keuze van de inschrijvingsplugin hangt ervan af. Daarom testen we 2–3 opties op een testsite voor we beslissen.
 
+Voorlopige voorkeur: een bestaande plugin + een kleine eigen uitbreiding voor wat nergens bestaat (vooral de bezettingslogica). Nog verder te bestuderen en te bespreken: zie D9 in [05 – Beslissingen](05-decisions.md) en hoofdstuk 6 in [10 – WordPress of Laravel?](10-wordpress-vs-laravel.md). *(2026-12-04)*
+
 ## Omgevingen
 - **Lokale ontwikkeling** op de computer van de ontwikkelaar (met Docker, zie hieronder).
 - **Staging / testsite**: een kopie van de site om wijzigingen te testen voor ze live gaan. Veel hostingproviders bieden dit aan.
