@@ -33,7 +33,7 @@ flowchart TD
     MED --> M1["Weekly sessions"]
     MED --> M2["Meditation days"]
     MED --> M3["Weekends"]
-    MED --> M4["Retreats"]
+    MED --> M4["Intensive retreats"]
     MED --> M5["Personal stay"]
     MED --> M6["Young people and children"]
 
@@ -74,7 +74,7 @@ Home
 │   ├─ Weekly sessions    (Brussels, Boitsfort, Liège?, online)
 │   ├─ Meditation days    (incl. veyyavacca days)
 │   ├─ Weekends           (intensive, study and meditation)
-│   ├─ Retreats           (filter: Mahasi, Abhidhamma, Sutta, Metta, self-retreat)
+│   ├─ Intensive retreats (filter: Mahasi, Abhidhamma, Sutta, Metta, self-retreat)
 │   ├─ Personal stay      (individual and meditative stays)
 │   └─ Young people and children
 ├─ First time?            (What is Vipassana · What happens during a retreat · Practical ·
@@ -98,7 +98,7 @@ Generated automatically: one page per event (with registration button) and per t
 | ↳ Weekly sessions | Evenings per location (Brussels – Montgomery, Boitsfort, …) and online | People who want to meditate close to home |
 | ↳ Meditation days | Day retreats, also for beginners, and the **veyyavacca days**: the activities on those days are an ideal opportunity to practise meditation during daily activities | People who want to try it out, people who want to practise meditation in daily life |
 | ↳ Weekends | Intensive weekends and the study and meditation weekend | People with some experience |
-| ↳ Retreats | All longer retreats. Explanation of the types (Mahasi, Abhidhamma, Sutta, Metta, self-retreat) and a filter per type | Experienced meditators |
+| ↳ Intensive retreats | All longer retreats. Explanation of the types (Mahasi, Abhidhamma, Sutta, Metta, self-retreat) and a filter per type | Experienced meditators |
 | ↳ Personal stay | Individual and meditative stays at Dhammaramsi | People who want to come at their own pace |
 | ↳ Young people and children | Courses for young people, the day for children | Parents, young people |
 | **First time?** | What is Vipassana (also: not only Goenka, open to everyone), what happens during a retreat, practical information (what to bring, rules of conduct, food), prices and the principle of dāna, how to register, frequently asked questions | Newcomers |
@@ -128,13 +128,13 @@ This table helps when moving the content. Every old address must later **redirec
 | Nos enseignants / Onze leraren | About us › Teachers (+ a page per teacher) |
 | Accompagnateurs laïcs / Lekenbegeleiders | About us › Lay meditation advisors |
 | La méditation Vipassana / Vipassana meditatie | First time? › What is Vipassana? |
-| Retraites Mahasi / Mahasi retraites | Meditate with us › Retreats (explanation of the type + filter) |
-| Retraites Abhidhamma / Abhidhamma retraites | Meditate with us › Retreats (idem) |
-| Retraites suttas et méditation / Sutta retraite | Meditate with us › Retreats (idem) |
-| Retraites Metta / Metta retraites | Meditate with us › Retreats (idem) |
+| Retraites Mahasi / Mahasi retraites | Meditate with us › Intensive retreats (explanation of the type + filter) |
+| Retraites Abhidhamma / Abhidhamma retraites | Meditate with us › Intensive retreats (idem) |
+| Retraites suttas et méditation / Sutta retraite | Meditate with us › Intensive retreats (idem) |
+| Retraites Metta / Metta retraites | Meditate with us › Intensive retreats (idem) |
 | Photos / Beelden | Dhammaramsi › Photos |
 | Agenda / Agenda 2027 | Agenda |
-| Retraites intensives / Intensieve retraites | Meditate with us › Retreats |
+| Retraites intensives / Intensieve retraites | Meditate with us › Intensive retreats |
 | Weekends intensifs / Intensieve weekends | Meditate with us › Weekends |
 | Weekend d'étude et de méditation / Meditatie en studie weekend | Meditate with us › Weekends |
 | Journées intensives / Dag programma meditatie | Meditate with us › Meditation days |

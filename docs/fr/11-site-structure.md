@@ -33,7 +33,7 @@ flowchart TD
     MED --> M1["Séances hebdomadaires"]
     MED --> M2["Journées de méditation"]
     MED --> M3["Week-ends"]
-    MED --> M4["Retraites"]
+    MED --> M4["Retraites intensives"]
     MED --> M5["Séjour personnel"]
     MED --> M6["Jeunes et enfants"]
 
@@ -74,7 +74,7 @@ Accueil
 │   ├─ Séances hebdomadaires (Bruxelles, Boitsfort, Liège ?, en ligne)
 │   ├─ Journées de méditation (y compris les journées veyyavacca)
 │   ├─ Week-ends          (intensifs, étude et méditation)
-│   ├─ Retraites          (filtre : Mahasi, Abhidhamma, Sutta, Metta, self-retraite)
+│   ├─ Retraites intensives (filtre : Mahasi, Abhidhamma, Sutta, Metta, self-retraite)
 │   ├─ Séjour personnel   (séjours individuels et méditatifs)
 │   └─ Jeunes et enfants
 ├─ Première fois ?        (Qu'est-ce que la Vipassana · Comment se déroule une retraite ·
@@ -98,7 +98,7 @@ Créé automatiquement : une page par événement (avec bouton d'inscription) et
 | ↳ Séances hebdomadaires | Soirées par lieu (Bruxelles – Montgomery, Boitsfort, …) et en ligne | Ceux qui veulent méditer près de chez eux |
 | ↳ Journées de méditation | Journées de retraite, aussi pour débutants, et les **journées veyyavacca** : les activités de ces journées sont une occasion idéale de pratiquer la méditation pendant les activités quotidiennes | Ceux qui veulent découvrir, ceux qui veulent pratiquer la méditation dans la vie quotidienne |
 | ↳ Week-ends | Week-ends intensifs et le week-end d'étude et de méditation | Ceux qui ont déjà un peu d'expérience |
-| ↳ Retraites | Toutes les retraites plus longues. Explication des types (Mahasi, Abhidhamma, Sutta, Metta, self-retraite) et un filtre par type | Méditants expérimentés |
+| ↳ Retraites intensives | Toutes les retraites plus longues. Explication des types (Mahasi, Abhidhamma, Sutta, Metta, self-retraite) et un filtre par type | Méditants expérimentés |
 | ↳ Séjour personnel | Séjours individuels et méditatifs à Dhammaramsi | Ceux qui veulent venir à leur propre rythme |
 | ↳ Jeunes et enfants | Stages pour jeunes, la journée pour enfants | Parents, jeunes |
 | **Première fois ?** | Qu'est-ce que la Vipassana (aussi : pas seulement Goenka, ouvert à tous), comment se déroule une retraite, infos pratiques (quoi apporter, règles de vie, repas), les prix et le principe du dāna, comment s'inscrire, questions fréquentes | Nouveaux venus |
@@ -128,13 +128,13 @@ Ce tableau aide lors du déménagement du contenu. Chaque ancienne adresse devra
 | Nos enseignants / Onze leraren | Qui sommes-nous › Enseignants (+ une page par enseignant) |
 | Accompagnateurs laïcs / Lekenbegeleiders | Qui sommes-nous › Accompagnateurs laïcs |
 | La méditation Vipassana / Vipassana meditatie | Première fois ? › Qu'est-ce que la Vipassana ? |
-| Retraites Mahasi / Mahasi retraites | Méditer avec nous › Retraites (explication du type + filtre) |
-| Retraites Abhidhamma / Abhidhamma retraites | Méditer avec nous › Retraites (idem) |
-| Retraites suttas et méditation / Sutta retraite | Méditer avec nous › Retraites (idem) |
-| Retraites Metta / Metta retraites | Méditer avec nous › Retraites (idem) |
+| Retraites Mahasi / Mahasi retraites | Méditer avec nous › Retraites intensives (explication du type + filtre) |
+| Retraites Abhidhamma / Abhidhamma retraites | Méditer avec nous › Retraites intensives (idem) |
+| Retraites suttas et méditation / Sutta retraite | Méditer avec nous › Retraites intensives (idem) |
+| Retraites Metta / Metta retraites | Méditer avec nous › Retraites intensives (idem) |
 | Photos / Beelden | Dhammaramsi › Photos |
 | Agenda / Agenda 2027 | Agenda |
-| Retraites intensives / Intensieve retraites | Méditer avec nous › Retraites |
+| Retraites intensives / Intensieve retraites | Méditer avec nous › Retraites intensives |
 | Weekends intensifs / Intensieve weekends | Méditer avec nous › Week-ends |
 | Weekend d'étude et de méditation / Meditatie en studie weekend | Méditer avec nous › Week-ends |
 | Journées intensives / Dag programma meditatie | Méditer avec nous › Journées de méditation |

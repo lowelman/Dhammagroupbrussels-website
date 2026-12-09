@@ -33,7 +33,7 @@ flowchart TD
     MED --> M1["Wekelijkse sessies"]
     MED --> M2["Meditatiedagen"]
     MED --> M3["Weekends"]
-    MED --> M4["Retraites"]
+    MED --> M4["Intensieve retraites"]
     MED --> M5["Persoonlijk verblijf"]
     MED --> M6["Jongeren en kinderen"]
 
@@ -74,7 +74,7 @@ Home
 │   ├─ Wekelijkse sessies (Brussel, Bosvoorde, Luik?, online)
 │   ├─ Meditatiedagen     (incl. veyyavacca-dagen)
 │   ├─ Weekends           (intensief, studie en meditatie)
-│   ├─ Retraites          (filter: Mahasi, Abhidhamma, Sutta, Metta, zelfretraite)
+│   ├─ Intensieve retraites (filter: Mahasi, Abhidhamma, Sutta, Metta, zelfretraite)
 │   ├─ Persoonlijk verblijf (individuele en meditatieve verblijven)
 │   └─ Jongeren en kinderen
 ├─ Eerste keer?           (Wat is Vipassana · Hoe verloopt een retraite · Praktisch ·
@@ -98,7 +98,7 @@ Automatisch gemaakt: één pagina per evenement (met inschrijfknop) en per leraa
 | ↳ Wekelijkse sessies | Avonden per locatie (Brussel – Montgomery, Bosvoorde, …) en online | Wie dicht bij huis wil mediteren |
 | ↳ Meditatiedagen | Dagretraites, ook voor beginners, en de **veyyavacca-dagen**: de activiteiten op die dagen zijn een ideale gelegenheid om meditatie tijdens dagelijkse activiteiten te oefenen | Wie wil proeven, wie meditatie in het dagelijks leven wil oefenen |
 | ↳ Weekends | Intensieve weekends en het studie- en meditatieweekend | Wie al wat ervaring heeft |
-| ↳ Retraites | Alle langere retraites. Uitleg over de types (Mahasi, Abhidhamma, Sutta, Metta, zelfretraite) en een filter per type | Ervaren mediteerders |
+| ↳ Intensieve retraites | Alle langere retraites. Uitleg over de types (Mahasi, Abhidhamma, Sutta, Metta, zelfretraite) en een filter per type | Ervaren mediteerders |
 | ↳ Persoonlijk verblijf | Individuele en meditatieve verblijven in Dhammaramsi | Wie op eigen ritme wil komen |
 | ↳ Jongeren en kinderen | Cursussen voor jongeren, de dag voor kinderen | Ouders, jongeren |
 | **Eerste keer?** | Wat is Vipassana (ook: niet alleen Goenka, open voor iedereen), hoe verloopt een retraite, praktisch (wat meebrengen, leefregels, eten), prijzen en het principe van dāna, hoe inschrijven, veelgestelde vragen | Nieuwkomers |
@@ -128,13 +128,13 @@ Deze tabel helpt bij het verhuizen van de inhoud. Elk oud adres moet later **doo
 | Nos enseignants / Onze leraren | Over ons › Leraren (+ een pagina per leraar) |
 | Accompagnateurs laïcs / Lekenbegeleiders | Over ons › Lekenbegeleiders |
 | La méditation Vipassana / Vipassana meditatie | Eerste keer? › Wat is Vipassana? |
-| Retraites Mahasi / Mahasi retraites | Mediteren met ons › Retraites (uitleg over het type + filter) |
-| Retraites Abhidhamma / Abhidhamma retraites | Mediteren met ons › Retraites (idem) |
-| Retraites suttas et méditation / Sutta retraite | Mediteren met ons › Retraites (idem) |
-| Retraites Metta / Metta retraites | Mediteren met ons › Retraites (idem) |
+| Retraites Mahasi / Mahasi retraites | Mediteren met ons › Intensieve retraites (uitleg over het type + filter) |
+| Retraites Abhidhamma / Abhidhamma retraites | Mediteren met ons › Intensieve retraites (idem) |
+| Retraites suttas et méditation / Sutta retraite | Mediteren met ons › Intensieve retraites (idem) |
+| Retraites Metta / Metta retraites | Mediteren met ons › Intensieve retraites (idem) |
 | Photos / Beelden | Dhammaramsi › Foto's |
 | Agenda / Agenda 2027 | Agenda |
-| Retraites intensives / Intensieve retraites | Mediteren met ons › Retraites |
+| Retraites intensives / Intensieve retraites | Mediteren met ons › Intensieve retraites |
 | Weekends intensifs / Intensieve weekends | Mediteren met ons › Weekends |
 | Weekend d'étude et de méditation / Meditatie en studie weekend | Mediteren met ons › Weekends |
 | Journées intensives / Dag programma meditatie | Mediteren met ons › Meditatiedagen |
