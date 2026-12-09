@@ -15,9 +15,9 @@
                         "nl":  "1A2009206AD0ACA34DEA4F28A744308C56563BA4A3CBE257E41FAC23A42FB41A"
                     },
     "04-technology-and-architecture.md":  {
-                                              "en":  "ABCD8206BEF201C37EF10A6E0B65E90E8790478D8A3C72A2DD7B41B91FA70AA4",
-                                              "fr":  "744B4F2105BD920578C651386CBC408B4122BF7830DA4A957DBE01A9AD2161D8",
-                                              "nl":  "3FE551AA3B1B860DA658EEA2B4382125BFBDF6328295C6850F34E8B2BFA42FC0"
+                                              "en":  "BB154D14255A046BCF0CFA5B4FCC2F411E42204915E0902791B0474851013A23",
+                                              "fr":  "55CDE49C1FBEF1C69D116AAF93C275CC1DAFB4BEFE4F9F09C0495E751D25C919",
+                                              "nl":  "550F2B2CB803150D3613F2FF075E17DE6707600B2E9F667CF762B006F950EE7E"
                                           },
     "05-decisions.md":  {
                             "en":  "952D8A33B4F7D1D6D472220B0E32C63A24E4B31B30C393CA3F65C5362A148F04",
@@ -48,5 +48,10 @@
                                        "en":  "BE8BEF52CA2C914F709BB82AA7EDCE57E88D0EE8E6FD105036DBA5EA5F0C5D39",
                                        "fr":  "ECE65CD4A5517598C7A4434556A80452F26DC37F24FE6D9B4FF199AF67D57645",
                                        "nl":  "69E4A0C4D162AA11D637D94B1726370FD96799110EF22EA1BDD50BCCEA11CAFF"
-                                   }
+                                   },
+    "11-site-structure.md":  {
+                                 "en":  "C145BE29C533E59B0E1F48061B57CF7158645C28BEE9C0F48A1CAB804E70664F",
+                                 "fr":  "7608467F1C78F173B37381A38BC3D037A3137502583E5F07DFB7477FBD35ACAF",
+                                 "nl":  "DEE48E4F7119BD53DD96752119DCD1EBD2359D30A1F68C8BEA7371BAEE50FCAA"
+                             }
 }

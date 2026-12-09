@@ -20,6 +20,7 @@ Overwogen alternatieven (voorlopig afgeraden):
 | Behoefte | Optie(s) | Opmerkingen |
 |---|---|---|
 | Moderne, responsive look | Een licht blokthema: Kadence, GeneratePress, Astra of Twenty Twenty-Five | Vervangt het Rara-thema. Gebruikt de blokeditor van WordPress. |
+| Duidelijke structuur en navigatie | Een eenvoudiger menu (max. 6 hoofditems, 2 niveaus), ingedeeld naar wat de bezoeker wil doen | R2. Voorstel in [11 – Structuur van de nieuwe website](11-site-structure.md) *(2026-12-09)* |
 | Agenda | *The Events Calendar* of *Events Manager* | Gestructureerde evenementen (datum, locatie, leraar, taal, prijs), lijst- en maandweergave, filters, ICS-export / "toevoegen aan agenda" (R3–R5) |
 | Inschrijven + betalen | 1) *Events Manager Pro* (boekingen ingebouwd in de agenda) · 2) *WooCommerce* + boekingsuitbreiding · 3) formulierplugin (*Fluent Forms* / *Gravity Forms*) | Te vergelijken op: prijsvarianten, capaciteit per categorie, goedkeuringsflow, wachtlijst |
 | Betaalprovider | **Mollie** (Belgisch: Bancontact, Payconiq, kaarten, overschrijving) – eventueel Stripe | Mollie heeft plugins voor WooCommerce, Gravity Forms, Fluent Forms, … |

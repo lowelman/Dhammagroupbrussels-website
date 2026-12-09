@@ -20,6 +20,7 @@ Alternatives envisagées (déconseillées pour l'instant) :
 | Besoin | Option(s) | Remarques |
 |---|---|---|
 | Look moderne et responsive | Un thème de blocs léger : Kadence, GeneratePress, Astra ou Twenty Twenty-Five | Remplace le thème Rara. Utilise l'éditeur de blocs de WordPress. |
+| Structure et navigation claires | Un menu plus simple (max. 6 éléments principaux, 2 niveaux), organisé selon ce que le visiteur veut faire | R2. Proposition dans [11 – Structure du nouveau site](11-site-structure.md) *(2026-12-09)* |
 | Agenda | *The Events Calendar* ou *Events Manager* | Événements structurés (date, lieu, enseignant, langue, prix), vues liste et mois, filtres, export ICS / « ajouter à l'agenda » (R3–R5) |
 | Inscription + paiement | 1) *Events Manager Pro* (réservations intégrées à l'agenda) · 2) *WooCommerce* + extension de réservation · 3) plugin de formulaires (*Fluent Forms* / *Gravity Forms*) | À comparer sur : variantes de prix, capacité par catégorie, processus d'approbation, liste d'attente |
 | Prestataire de paiement | **Mollie** (belge : Bancontact, Payconiq, cartes, virement) – éventuellement Stripe | Mollie a des plugins pour WooCommerce, Gravity Forms, Fluent Forms, … |
