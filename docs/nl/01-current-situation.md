@@ -32,9 +32,9 @@ Bron: pluginlijst in het beheerpaneel, 2026-11-28. In totaal **18 plugins**: 15 
 | Ivory Search | 5.5.20 | actief | Uitgebreide zoekfunctie | |
 | Jetpack | 15.8.1 | actief | Statistieken, CDN voor afbeeldingen, beveiliging | |
 | Polylang | 3.9.2 | actief | Meertaligheid (FR/NL/EN/DE) | Gratis versie |
-| PublishPress Authors Free | 4.18.0 | actief | Meerdere auteurs per bericht | Update naar 4.20.1 geblokkeerd: **PHP-versie te oud** |
-| PublishPress Capabilities Free | 2.53.0 | actief | Gebruikersrollen en rechten beheren | Update naar 2.54.0 geblokkeerd: **PHP-versie te oud** |
-| PublishPress Permissions Free | 4.9.1 | actief | Toegang tot pagina's/berichten per rol beperken | Update naar 5.0.3 geblokkeerd: **PHP-versie te oud** |
+| PublishPress Authors Free | 4.18.0 | actief | Meerdere auteurs per bericht | Update naar 4.20.1 was geblokkeerd (PHP te oud); **bijgewerkt na de PHP-update** (2026-12-09) |
+| PublishPress Capabilities Free | 2.53.0 | actief | Gebruikersrollen en rechten beheren | Update naar 2.54.0 was geblokkeerd (PHP te oud); **bijgewerkt na de PHP-update** (2026-12-09) |
+| PublishPress Permissions Free | 4.9.1 | actief | Toegang tot pagina's/berichten per rol beperken | Update naar 5.0.3 was geblokkeerd (PHP te oud); **bijgewerkt na de PHP-update** (2026-12-09) |
 | Query Monitor | 3.18.0 | actief | Ontwikkelaarstool (fouten, trage queries) | Update naar 4.1.2 beschikbaar; auto-updates uit. Hoort normaal niet actief op een live site |
 | Ray Enterprise Translation | 1.7.5 | actief | Automatische vertaling via de cloud | Waarschijnlijk gekoppeld aan Polylang. Nog na te gaan: betalend? |
 | Recent Posts Widget With Thumbnails | 7.2.0 | actief | Lijst met recente berichten in de zijbalk | |
@@ -46,9 +46,18 @@ Bron: pluginlijst in het beheerpaneel, 2026-11-28. In totaal **18 plugins**: 15 
 
 > **Belangrijk – PHP-update:** de update van PHP is **heel dringend** (veiligheid). Er worden al back-ups gemaakt, maar maak **net vóór de PHP-update eerst een verse back-up** (bestanden én database) in UpdraftPlus, en download die naar een eigen computer (de back-ups staan nu alleen op de webserver). Zo kunnen we terug als een plugin of het thema niet werkt met de nieuwe PHP-versie. *(2026-11-29)*
 >
-> **To do:** contact opnemen met Matthias om te vragen of het ok is om PHP te updaten. *(2026-11-29)*
+> **To do:** contact opnemen met Matthias om te vragen of het ok is om PHP te updaten. *(2026-11-29)* → **Akkoord gekregen** *(2026-12-08)*; de verse back-up is gemaakt (zie het punt over back-ups hieronder).
+>
+> **Uitgevoerd** *(8–9 december 2026)*: PHP omgeschakeld van **7.4.33 naar 8.3** in konsoleH (HOSTING CONFIGURATION → PHP), na akkoord van de betrokkenen per e-mail. Vooraf gecontroleerd: de `.htaccess` in `public_html` zet geen eigen PHP-versie vast. Getest: 38 belangrijke publieke pagina's en 150 willekeurige pagina's uit de sitemap (geen fouten), en in het beheerpaneel het dashboard, de editor, Bibliotheque, Audiotheque, Languages, Plugins en UpdraftPlus. Site Health toont geen kritieke melding meer. Daarna de geblokkeerde plugin-updates uitgevoerd (o.a. de drie PublishPress-plugins): gelukt.
+>
+> **Nog open, telkens apart:** WordPress bijwerken van 6.8.13 naar 7.2 (met eerst een nieuwe back-up); `max_execution_time` verhogen (nu 60 seconden); de back-ups structureel oplossen (zie hieronder); de traagheid van de server navragen bij Hetzner.
 - **Bibliotheque** en **Audiotheque** komen uit geen enkele plugin in deze lijst. Er zijn ook geen *must-use plugins* (plugins die niet in de gewone lijst verschijnen; bevestigd in de UpdraftPlus-instellingen, 2026-11-28). Ze worden dus bijna zeker aangemaakt door het thema (Rara) of door eigen code (bv. in `functions.php`). Nog uit te zoeken.
 - **Back-ups** (UpdraftPlus) worden maar **één keer per maand** gemaakt, voor de bestanden én voor de database. Bij een probleem kan tot een maand aan wijzigingen verloren gaan. Bovendien is er **geen externe opslag** ingesteld: de back-ups staan alleen op de webserver. Valt de server uit of wordt de site gehackt, dan zijn de site én de back-ups weg.
+  - **De geplande back-ups mislukten al anderhalf jaar** *(vastgesteld 2026-12-08)*. Bijna alle back-ups zijn rond 00:50 's nachts gestart: dat zijn de geplande maandelijkse back-ups, en ze zijn anderhalf jaar lang telkens halverwege blijven steken, door de trage server. Elke mislukte poging liet stukken achter. Zo is ongeveer 3 GB aan onbruikbare back-upbestanden op de server ontstaan. Het betekent ook dat de site al die tijd **geen betrouwbare automatische back-up** had, alleen af en toe een die toevallig wel lukte. Dat moeten we later **structureel oplossen**.
+    - Bron: na "Rescan local folder for new backup sets" in UpdraftPlus verschenen 10 onvolledige back-ups (juni 2025 – december 2026), elk met slechts een deel van de onderdelen en zonder database. UpdraftPlus gebruikte in totaal 4 GB, waarvan de twee geldige back-ups maar ongeveer 1 GB.
+    - De **server is uitzonderlijk traag**: bij een handmatige back-up op 7 december duurde het inpakken van de plugins (60 MB) bijna 5 uur, en de hele back-up liep ongeveer 9,5 uur tot ze vastliep vóór de database. De database moest apart geback-upt worden (8 december). Mogelijke oorzaak: beperkte rekenkracht of schijfsnelheid van het hostingpakket ("Level 1"), nog na te gaan bij Hetzner.
+    - Andere vaststellingen bij deze controle: de schijfruimte van het hostingpakket was bijna vol (8 van 10 GB); UpdraftPlus bewaart maar **1** back-up (oudere worden automatisch verwijderd); er stond **geen automatische back-up van de database** meer gepland; het log bevestigt **PHP 7.4.33**. De oude `-old`-mappen van een vroeger teruggezette back-up zijn op 2026-12-08 verwijderd.
+    - **Opruiming uitgevoerd (2026-12-08):** eerst een volledige nieuwe back-up gemaakt en gedownload naar een eigen computer (bestanden 7 december, database 8 december; samen ± 1 GB), net als de vorige back-up (19 november / 8 oktober). Daarna de `-old`-mappen en de 10 onvolledige back-ups verwijderd. UpdraftPlus gebruikt nu nog ± 1 GB (was 4 GB); de schijfruimte van het hostingpakket ging van **8 naar 4 GB** (van 10 GB, volgens konsoleH).
 - De drie PublishPress-plugins wijzen erop dat er ooit verschillende gebruikersrollen en afgeschermde inhoud ingesteld zijn. Nog na te gaan welke pagina's afgeschermd zijn (relevant voor de interne informatie voor vrijwilligers).
 - Er is **geen SEO-plugin actief** (Yoast staat uit).
 

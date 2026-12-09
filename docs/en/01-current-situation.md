@@ -32,9 +32,9 @@ Source: plugin list in the admin dashboard, 2026-11-28. In total **18 plugins**:
 | Ivory Search | 5.5.20 | active | Extended search function | |
 | Jetpack | 15.8.1 | active | Statistics, image CDN, security | |
 | Polylang | 3.9.2 | active | Multilingual (FR/NL/EN/DE) | Free version |
-| PublishPress Authors Free | 4.18.0 | active | Multiple authors per post | Update to 4.20.1 blocked: **PHP version too old** |
-| PublishPress Capabilities Free | 2.53.0 | active | Manage user roles and permissions | Update to 2.54.0 blocked: **PHP version too old** |
-| PublishPress Permissions Free | 4.9.1 | active | Restrict access to pages/posts per role | Update to 5.0.3 blocked: **PHP version too old** |
+| PublishPress Authors Free | 4.18.0 | active | Multiple authors per post | Update to 4.20.1 was blocked (PHP too old); **updated after the PHP update** (2026-12-09) |
+| PublishPress Capabilities Free | 2.53.0 | active | Manage user roles and permissions | Update to 2.54.0 was blocked (PHP too old); **updated after the PHP update** (2026-12-09) |
+| PublishPress Permissions Free | 4.9.1 | active | Restrict access to pages/posts per role | Update to 5.0.3 was blocked (PHP too old); **updated after the PHP update** (2026-12-09) |
 | Query Monitor | 3.18.0 | active | Developer tool (errors, slow queries) | Update to 4.1.2 available; auto-updates off. Should normally not be active on a live site |
 | Ray Enterprise Translation | 1.7.5 | active | Automatic translation via the cloud | Probably linked to Polylang. Still to check: paid? |
 | Recent Posts Widget With Thumbnails | 7.2.0 | active | List of recent posts in the sidebar | |
@@ -46,9 +46,18 @@ Source: plugin list in the admin dashboard, 2026-11-28. In total **18 plugins**:
 
 > **Important – PHP update:** the PHP update is **very urgent** (security). Backups are already being made, but **just before the PHP update, first make a fresh backup** (files and database) in UpdraftPlus, and download it to your own computer (the backups are currently stored only on the web server). That way we can go back if a plugin or the theme does not work with the new PHP version. *(2026-11-29)*
 >
-> **To do:** contact Matthias to ask whether it is OK to update PHP. *(2026-11-29)*
+> **To do:** contact Matthias to ask whether it is OK to update PHP. *(2026-11-29)* → **Approval received** *(2026-12-08)*; the fresh backup has been made (see the point about backups below).
+>
+> **Done** *(8–9 December 2026)*: PHP switched from **7.4.33 to 8.3** in konsoleH (HOSTING CONFIGURATION → PHP), after approval from the people involved by e-mail. Checked beforehand: the `.htaccess` in `public_html` does not set its own PHP version. Tested: 38 key public pages and 150 random pages from the sitemap (no errors), and in the admin panel the dashboard, the editor, Bibliotheque, Audiotheque, Languages, Plugins and UpdraftPlus. Site Health no longer shows a critical issue. Then the blocked plugin updates were carried out (including the three PublishPress plugins): successful.
+>
+> **Still open, each separately:** update WordPress from 6.8.13 to 7.2 (with a new backup first); increase `max_execution_time` (now 60 seconds); solve the backups structurally (see below); ask Hetzner about the slowness of the server.
 - **Bibliotheque** and **Audiotheque** do not come from any plugin in this list. There are also no *must-use plugins* (plugins that do not appear in the normal list; confirmed in the UpdraftPlus settings, 2026-11-28). So they are almost certainly created by the theme (Rara) or by custom code (e.g. in `functions.php`). Still to find out.
 - **Backups** (UpdraftPlus) are made only **once a month**, for both the files and the database. If something goes wrong, up to a month of changes can be lost. Moreover, **no remote storage** is configured: the backups are stored only on the web server. If the server fails or the site is hacked, both the site and the backups are gone.
+  - **The scheduled backups had been failing for a year and a half** *(found 2026-12-08)*. Almost all backups were started around 00:50 at night: these are the scheduled monthly backups, and for a year and a half they got stuck halfway every time, because of the slow server. Every failed attempt left pieces behind. That is how about 3 GB of unusable backup files built up on the server. It also means that all that time the site had **no reliable automatic backup**, only occasionally one that happened to succeed. We have to **solve this structurally** later.
+    - Source: after "Rescan local folder for new backup sets" in UpdraftPlus, 10 incomplete backups appeared (June 2025 – December 2026), each with only part of the components and without a database. UpdraftPlus used 4 GB in total, of which the two valid backups took only about 1 GB.
+    - The **server is exceptionally slow**: during a manual backup on 7 December, zipping the plugins (60 MB) took almost 5 hours, and the whole backup ran for about 9.5 hours until it got stuck before the database. The database had to be backed up separately (8 December). Possible cause: limited computing power or disk speed of the hosting package ("Level 1"), still to be checked with Hetzner.
+    - Other findings during this check: the disk space of the hosting package was almost full (8 of 10 GB); UpdraftPlus keeps only **1** backup (older ones are deleted automatically); **no automatic database backup** was scheduled any more; the log confirms **PHP 7.4.33**. The old `-old` folders from an earlier restored backup were deleted on 2026-12-08.
+    - **Cleanup carried out (2026-12-08):** first a complete new backup was made and downloaded to our own computer (files 7 December, database 8 December; together ± 1 GB), as was the previous backup (19 November / 8 October). Then the `-old` folders and the 10 incomplete backups were deleted. UpdraftPlus now uses only ± 1 GB (was 4 GB); the disk space of the hosting package went from **8 to 4 GB** (of 10 GB, according to konsoleH).
 - The three PublishPress plugins suggest that different user roles and restricted content were set up at some point. Still to check which pages are restricted (relevant for the internal information for volunteers).
 - There is **no active SEO plugin** (Yoast is off).
 
